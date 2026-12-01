@@ -4,8 +4,9 @@ Plan a Boston College dorm room in 3D. Pick your hall and room, choose a vibe an
 
 ## What's in it
 
-- **Real rooms:** Fenwick, Fitzpatrick, Cheverus, Williams (including the x23, x29 and 420 triples) and Medeiros, measured from BC's IR&P floor plans (1/16″ = 1′-0″, about ±6″).
-- **3D view** (three.js) with per-hall floors, windows, heating and closets, and several furniture layouts per room.
+- **Real rooms:** 10 halls (Cheverus, Fenwick, Fitzpatrick, Medeiros, Roncalli, Rubenstein, Walsh, Welch, Williams, Xavier), measured from BC's IR&P floor plans (1/16″ = 1′-0″). Floor plans are JSON files in `floorplans/`: see `floorplans/README.md` to add more.
+- **Lifelike 3D** (three.js): a walk-in eye-level view, daylight through real window openings, generated wood, fabric, tile, carpet and cinderblock materials, ambient occlusion, and automatic quality settings for phones.
+- **Phone-first flow:** Room → Style → Your stuff (things you already own come off the list) → Designs (swipe styles, before/after slider) → Shop.
 - **Rules engine** from BC's *Conditions for Residency 2026–2027* (F.2–F.8): banned items are blocked or swapped for allowed ones.
 - **Shopping list** with Target/Amazon links, a per-person budget and a roommate cost split.
 - **Shared plans:** sign in by email, create a plan, send an invite link; everyone in the plan sees edits live.
@@ -42,7 +43,11 @@ Push to GitHub, import the repo on vercel.com, and add the same environment vari
 
 | Path | What it does |
 | --- | --- |
-| `src/lib/data.ts` | Rooms, halls, styles, catalog and BC rules |
+| `floorplans/` | Hall and room-type JSON files (the source of every room) |
+| `scripts/build-floorplans.mjs` | Validates floor plans and builds `src/floorplans/registry.generated.json` |
+| `src/lib/layout.ts` | Furniture layout templates and the auto-layout engine |
+| `src/lib/textures.ts` | Generated PBR materials |
+| `src/lib/data.ts` | Styles, catalog and BC rules; loads the floor plan registry |
 | `src/lib/design.ts` | Turns a plan's state into a design: picks, budget, rule notes, shopping lines |
 | `src/lib/scene.ts` | three.js room builder and the 2D floor plan |
 | `src/lib/usePlan.ts` | Loads, saves and live-syncs a plan (browser-only or Supabase) |

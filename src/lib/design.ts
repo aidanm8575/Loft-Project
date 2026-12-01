@@ -17,12 +17,23 @@ export type PlanState = {
   aiSummary: string | null;
   names: string[];
   assign: Record<string, string>;
+  /** Slots the residents already own (e.g. "fridge"): shown in the room, left off the shopping list. */
+  owned: string[];
+  /** Styles the residents like, for swiping between designs. */
+  liked: string[];
 };
+
+/** Things students commonly bring from home, by catalog slot. */
+export const OWNABLE: [slot: string, label: string][] = [
+  ["bed", "Bedding"], ["topper", "Mattress topper"], ["pillows", "Throw pillows"], ["desklamp", "Desk lamp"], ["fridge", "Mini fridge"], ["micro", "Microwave"],
+  ["rug", "Rug"], ["curtains", "Curtains"], ["mirror", "Mirror"], ["floorlamp", "Floor lamp"], ["seat", "Chair or bean bag"], ["lights", "String lights"],
+  ["wall", "Wall art"], ["ubed", "Storage bins"], ["hamper", "Hamper"], ["deskstore", "Shelf or cart"], ["plant", "Plant"], ["power", "Power strip"],
+];
 
 export const DEFAULT_STATE: PlanState = {
   hall: "williams", room: "223", style: "c", budget: 400, store: "low", arr: null, extra: [],
   aiPicks: null, aiPal: null, aiName: null, aiSummary: null,
-  names: ["You", "Roommate 2", "Roommate 3", "Roommate 4"], assign: {},
+  names: ["You", "Roommate 2", "Roommate 3", "Roommate 4"], assign: {}, owned: [], liked: ["c", "m", "g"],
 };
 
 export type Note = { k: "ban" | "caution" | "info"; s: string; t: string };
@@ -78,7 +89,8 @@ export function design(s: PlanState) {
     }
     if (!out.includes(id)) out.push(id);
   }
-  const cost = (id: string) => { const it = CAT[id]; return it.per === "p" ? price(s, it) : (price(s, it) * (it.slot === "rug" ? nRug : 1)) / n; };
+  const owned = new Set(s.owned ?? []);
+  const cost = (id: string) => { const it = CAT[id]; if (owned.has(it.slot)) return 0; return it.per === "p" ? price(s, it) : (price(s, it) * (it.slot === "rug" ? nRug : 1)) / n; };
   const keep: string[] = []; let pp = 0;
   for (const id of [...out].sort((a, b) => CAT[a].pri - CAT[b].pri)) {
     let id2 = id; if (CAT[id].slot === "bed" && s.budget < 230 && !s.extra.includes(id)) id2 = "duv-basic";
@@ -96,8 +108,10 @@ export function design(s: PlanState) {
 export type Line = { key: string; it: any; qty: number; def: string; who: string };
 export function lines(s: PlanState, d: Design): Line[] {
   const L: Omit<Line, "who">[] = [];
+  const owned = new Set(s.owned ?? []);
   for (const id of d.ids) {
     const it = CAT[id];
+    if (owned.has(it.slot)) continue;
     if (it.per === "p") for (let i = 0; i < d.n; i++) L.push({ key: id + "#" + i, it, qty: 1, def: String(i) });
     else L.push({ key: id, it, qty: it.slot === "rug" ? d.lay.spots.rug.length : 1, def: "split" });
   }

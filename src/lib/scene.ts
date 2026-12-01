@@ -224,8 +224,8 @@ function build(d,hall){
     const gl=new THREE.MeshPhysicalMaterial({color:"#ffffff",roughness:.02,metalness:0,transparent:true,opacity:.12,envMapIntensity:1.2});
     bx(g,ww,wh,.03,gl,0,sill,-.05);bx(g,ww+.4,.22,.55,hp.trim,0,sill-.2,.25);
     // bright daylight beyond the glass (sky, distant trees)
-    const sky=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,wh+5),new THREE.MeshBasicMaterial({color:"#eaf3fb",toneMapped:false}));sky.position.set(0,sill+wh/2,-3);sky.rotation.y=Math.PI;g.add(sky);
-    const trees=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,2.2),new THREE.MeshBasicMaterial({color:"#9fb59a",toneMapped:false}));trees.position.set(0,sill+.6,-2.9);trees.rotation.y=Math.PI;g.add(trees);
+    const sky=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,wh+5),new THREE.MeshBasicMaterial({color:"#eaf3fb",toneMapped:false}));sky.position.set(0,sill+wh/2,-3);g.add(sky);
+    const trees=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,2.2),new THREE.MeshBasicMaterial({color:"#9fb59a",toneMapped:false}));trees.position.set(0,sill+.6,-2.9);g.add(trees);
     // soft skylight pouring in through the opening
     const sl=new THREE.RectAreaLight(0xe8f1ff,Q==="low"?3:4.2,ww,wh);sl.position.set(0,sill+wh/2,.1);sl.lookAt(0,sill+wh/2,5);g.add(sl);skyLights.push(sl);
     for(const yy of [sill-.05,sill+wh-.1])bx(g,ww+.3,.15,.12,hp.trim,0,yy,.05);for(const xx of [-ww/2-.08,ww/2+.08])bx(g,.16,wh+.1,.12,hp.trim,xx,sill,.05);
@@ -352,5 +352,5 @@ function highlight(key,on){const gs=groups[key]||groups[key.split("#")[0]]||[];
 
   let roomRef={};
   const buildAsync=(d,hall)=>new Promise((res,rej)=>setTimeout(()=>{try{roomRef=d.rt;build(d,hall);res()}catch(e){rej(e)}},30));
-  return {build:buildAsync,setView,highlight,quality:()=>Q,setQuality(q){Q=q;applyQuality();lastSize="";draw()},dispose(){ro.disconnect();composer?.dispose();pmrem.dispose();R.dispose()}};
+  return {snapshot(){draw();return cv.toDataURL("image/png")},build:buildAsync,setView,highlight,quality:()=>Q,setQuality(q){Q=q;applyQuality();lastSize="";draw()},dispose(){ro.disconnect();composer?.dispose();pmrem.dispose();R.dispose()}};
 }
