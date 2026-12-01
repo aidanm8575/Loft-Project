@@ -1,0 +1,16 @@
+{
+  "id": "medeiros",
+  "name": "Medeiros Townhouses",
+  "campus": "Upper Campus",
+  "style": {
+    "floor": "carpet",
+    "floorColor": "#8f8b84",
+    "wall": "#ecebe7",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#b8946a",
+    "trim": "#f6f5f2"
+  },
+  "finishesConfirmed": true
+}

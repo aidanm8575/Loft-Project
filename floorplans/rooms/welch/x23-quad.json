@@ -1,0 +1,21 @@
+{
+  "id": "welch/x23-quad",
+  "hall": "welch",
+  "label": "Quad (two connected rooms)",
+  "occupancy": 4,
+  "rooms": [
+    "123",
+    "223",
+    "323"
+  ],
+  "size": {
+    "w": 22.5,
+    "d": 16.9
+  },
+  "template": "quad",
+  "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+  }
+}

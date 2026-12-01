@@ -1,0 +1,20 @@
+{
+  "id": "fitzpatrick/quad",
+  "hall": "fitzpatrick",
+  "label": "Quad (two connected rooms)",
+  "occupancy": 4,
+  "rooms": [
+    "200",
+    "300"
+  ],
+  "size": {
+    "w": 23.2,
+    "d": 16.8
+  },
+  "template": "quad",
+  "source": {
+    "pdf": "Fitzpatrick_All_Floors.pdf",
+    "pages": "2-3",
+    "scale": "1/16 in = 1 ft"
+  }
+}

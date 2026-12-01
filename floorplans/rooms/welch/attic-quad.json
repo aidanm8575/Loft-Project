@@ -1,0 +1,20 @@
+{
+  "id": "welch/attic-quad",
+  "hall": "welch",
+  "extends": "williams/attic-quad",
+  "rooms": [
+    "402",
+    "406",
+    "408",
+    "410",
+    "412",
+    "416",
+    "418"
+  ],
+  "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+  },
+  "confirmed": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "roncalli/x23-triple",
+  "hall": "roncalli",
+  "extends": "williams/x23-triple",
+  "rooms": [
+    "223",
+    "323"
+  ],
+  "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "3-4",
+    "scale": "1/16 in = 1 ft",
+    "note": "Same layout as Williams x23, mirrored."
+  },
+  "confirmed": false
+}

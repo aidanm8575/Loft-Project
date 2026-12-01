@@ -1,0 +1,137 @@
+{
+  "id": "xavier/attic-quad",
+  "hall": "xavier",
+  "label": "Quad (attic, dormers)",
+  "occupancy": 4,
+  "size": {
+    "w": 33,
+    "d": 15.2
+  },
+  "closets": [
+    {
+      "x": 0.2,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 29.8,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 26.7,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 23.6,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    }
+  ],
+  "doors": [
+    {
+      "wall": "C",
+      "from": 3.6,
+      "to": 6.6
+    }
+  ],
+  "windows": [
+    {
+      "wall": "W",
+      "center": 5.5,
+      "width": 3
+    },
+    {
+      "wall": "W",
+      "center": 16.5,
+      "width": 3
+    },
+    {
+      "wall": "W",
+      "center": 27.5,
+      "width": 3
+    }
+  ],
+  "blocks": [
+    {
+      "x0": 0,
+      "z0": 11.2,
+      "x1": 3,
+      "z1": 15.2,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 8,
+      "z0": 11.2,
+      "x1": 14,
+      "z1": 15.2,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 19,
+      "z0": 11.2,
+      "x1": 25,
+      "z1": 15.2,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 30,
+      "z0": 11.2,
+      "x1": 33,
+      "z1": 15.2,
+      "height": 5,
+      "why": "attic knee wall"
+    }
+  ],
+  "slopes": [
+    {
+      "x0": 0,
+      "x1": 3,
+      "z0": 8.7,
+      "z1": 11.2
+    },
+    {
+      "x0": 8,
+      "x1": 14,
+      "z0": 8.7,
+      "z1": 11.2
+    },
+    {
+      "x0": 19,
+      "x1": 25,
+      "z0": 8.7,
+      "z1": 11.2
+    },
+    {
+      "x0": 30,
+      "x1": 33,
+      "z0": 8.7,
+      "z1": 11.2
+    }
+  ],
+  "layouts": "auto",
+  "confirmed": false,
+  "rooms": [
+    "434",
+    "443",
+    "453"
+  ],
+  "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: dormers vary by room."
+  }
+}

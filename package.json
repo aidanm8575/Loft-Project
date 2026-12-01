@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "floorplans": "node scripts/build-floorplans.mjs",
+    "predev": "node scripts/build-floorplans.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/build-floorplans.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

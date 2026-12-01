@@ -1,0 +1,14 @@
+{
+  "id": "welch/attic-triple",
+  "hall": "welch",
+  "extends": "williams/attic-triple",
+  "rooms": [
+    "420"
+  ],
+  "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+  },
+  "confirmed": false
+}

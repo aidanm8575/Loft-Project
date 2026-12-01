@@ -1,0 +1,21 @@
+{
+  "id": "medeiros/bedroom-double",
+  "hall": "medeiros",
+  "label": "Bedroom (double)",
+  "occupancy": 2,
+  "rooms": [
+    "A14",
+    "B13",
+    "C13"
+  ],
+  "size": {
+    "w": 11.8,
+    "d": 17.3
+  },
+  "template": "double",
+  "source": {
+    "pdf": "Medeiros_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+  }
+}

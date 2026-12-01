@@ -1,0 +1,16 @@
+{
+  "id": "fenwick",
+  "name": "Fenwick Hall",
+  "campus": "Upper Campus",
+  "style": {
+    "floor": "tile",
+    "floorColor": "#e4dccd",
+    "wall": "#efebe3",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#b48a5e",
+    "trim": "#f7f5f0"
+  },
+  "finishesConfirmed": true
+}

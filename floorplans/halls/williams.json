@@ -1,0 +1,16 @@
+{
+  "id": "williams",
+  "name": "Williams Hall",
+  "campus": "Upper Campus",
+  "style": {
+    "floor": "hardwood",
+    "floorColor": "#c1945f",
+    "wall": "#eeebe6",
+    "heat": "radiator",
+    "closets": "built-in",
+    "windows": "tall",
+    "wood": "#a07a52",
+    "trim": "#ffffff"
+  },
+  "finishesConfirmed": true
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cheverus/quad",
+  "hall": "cheverus",
+  "label": "Quad (two connected rooms)",
+  "occupancy": 4,
+  "rooms": [
+    "200",
+    "211"
+  ],
+  "size": {
+    "w": 23.2,
+    "d": 16.8
+  },
+  "template": "quad",
+  "source": {
+    "pdf": "Cheverus_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft"
+  }
+}

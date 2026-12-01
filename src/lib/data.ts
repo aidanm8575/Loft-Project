@@ -1,62 +1,32 @@
 // @ts-nocheck
-/* Room, style, rule and catalog data. Rooms measured from BC IR&P space-planning PDFs (1/16" = 1'-0"). */
-export const HP: Record<string, any> ={
-  fenwick:{floor:"tile",fc:"#e4dccd",wall:"#efebe3",heat:"base",closet:"built",win:"wide",wood:"#b48a5e",trim:"#f7f5f0"},
-  fitzpatrick:{floor:"tile",fc:"#d6d0c4",wall:"#eceae4",heat:"base",closet:"built",win:"wide",wood:"#a8825a",trim:"#f4f2ee"},
-  cheverus:{floor:"oak",fc:"#b0814f",wall:"#f1ebdf",heat:"rad",closet:"wardrobe",win:"tall",wood:"#8f6a48",trim:"#ffffff"},
-  williams:{floor:"oak",fc:"#c1945f",wall:"#eeebe6",heat:"rad",closet:"built",win:"tall",wood:"#a07a52",trim:"#ffffff"},
-  medeiros:{floor:"carpet",fc:"#8f8b84",wall:"#ecebe7",heat:"base",closet:"built",win:"wide",wood:"#b8946a",trim:"#f6f5f2"}
-};
-// double layout generator: three arrangements; no lofts/bunks (F.5)
-export function dl(x0,w,d,a,r0,r1){
-  const L="X"+x0+"+",R="X"+(x0+w)+"-",Wl="Z"+d+"-",cx=x0+w/2;
-  if(a==="l"&&w>=10.6)return{items:[["bed",L,d-3.45,r0,{h:1}],["bed",Wl,x0+3.4+3.45,r1,{h:-1,noArt:1}],["desk",R,d-5.1,r0],["desk",R,d-8.8,r1],["dresser",L,3.85,r0],["dresser",R,3.85,r1]],
-    spots:{rug:[[x0+6.2,d-7.2,4.6,5]],fridge:[L,7.5],seat:[x0+5.4,4.6],lamp:[x0+w-.7,d-.6],plant:[x0+w-.75,d-2.1]}};
-  if(a==="b")return{items:[["bed",L,6.05,r0,{h:-1}],["bed",R,6.05,r1,{h:-1}],["desk",L,d-3.85,r0],["desk",R,d-3.85,r1],["dresser",Wl,x0+1.45,r0],["dresser",Wl,x0+w-1.45,r1]],
-    spots:{rug:[[cx,6.3,Math.min(w-5.6,5),6]],fridge:[Wl,cx],seat:[cx,d-4.4],lamp:[cx+1.8,d-.7],plant:[cx-1.8,d-.8]}};
-  return{items:[["bed",L,d-5.6,r0,{h:-1}],["bed",R,d-5.6,r1,{h:-1}],["desk",Wl,x0+1.85,r0],["desk",Wl,x0+w-1.85,r1],["dresser",L,3.85,r0],["dresser",R,3.85,r1]],
-    spots:{rug:[[cx,d-5.6,Math.min(w-5.4,5),6.4]],fridge:[Wl,cx],seat:[cx,5.7],lamp:[cx+1.75,d-.7],plant:[cx-1.75,d-.8]}};
-}
-export const ARRN: Record<string, any> ={p:"Side by side",l:"L-shape",b:"Beds by the door"};
-function dbl(w,d,label="Double"){const arr={};for(const a of "plb")arr[ARRN[a]]=dl(0,w,d,a,0,1);
-  return{label,w,d,n:2,closets:[[0,0,3.5,2.4],[w-3.5,0,3.5,2.4]],doors:[[w/2-1.5,w/2+1.5]],windows:[{wall:"W",c:w/2,w:4.6}],parts:[],blocks:[],slopes:[],arr}}
-function quad(w,d){const bw=w/2,arr={};
-  for(const a of "plb"){const A=dl(0,bw,d,a,0,1),B=dl(bw,bw,d,a,2,3);arr[ARRN[a]]={items:[...A.items,...B.items],spots:{...A.spots,rug:[...A.spots.rug,...B.spots.rug]}}}
-  return{label:"Quad (two connected rooms)",w,d,n:4,closets:[[0,0,3.5,2.4],[bw-3.5,0,3.4,2.4],[bw+.1,0,3.4,2.4],[w-3.5,0,3.5,2.4]],doors:[[bw/2-1.5,bw/2+1.5],[bw+bw/2-1.5,bw+bw/2+1.5]],
-    windows:[{wall:"W",c:bw/2,w:4.6},{wall:"W",c:bw+bw/2,w:4.6}],parts:[[bw,3.4,bw,d]],blocks:[],slopes:[],arr}}
-function single(w,d){return{label:"Single",w,d,n:1,closets:[[0,0,3.5,2.4]],doors:[[4.6,7.4]],windows:[{wall:"W",c:w/2,w:4}],parts:[],blocks:[],slopes:[],arr:{
-  "Desk by the window":{items:[["bed","L",d-5.6,0,{h:-1}],["desk","W",w-1.95,0],["dresser","R",3.85,0]],spots:{rug:[[5.8,d-6.4,3.6,5]],fridge:["R",6.3],lamp:[w-.6,d-2.6]}},
-  "Bed under the window":{items:[["bed","W",3.55,0,{h:-1,noArt:1}],["desk","R",d-6,0],["dresser","L",3.85,0]],spots:{rug:[[3.6,d-6.4,4,4.4]],fridge:["L",7.1],lamp:[w-.6,d-.6],plant:[w-.7,d-2.1]}}}}}
-export const T: Record<string, any> ={
-  std:dbl(11.5,16.0),fit2:dbl(11.7,16.3),chev2:dbl(11.6,16.6),wil2:dbl(11.6,16.4),med2:dbl(11.8,17.3,"Bedroom (double)"),
-  fit1:single(8.3,16.3),quad:quad(23.2,16.8),
-  // Williams x23: L-shaped triple, partial wall splits a double side and a single nook
-  wilT23:{label:"Triple (L-shaped)",w:22.2,d:16.1,n:3,closets:[[0,0,3.5,2.4],[7.9,0,3.5,2.4],[11.7,0,3.4,2.4]],doors:[[4.2,7.2]],
-    windows:[{wall:"W",c:5.8,w:4.4},{wall:"W",c:17.3,w:3.2},{wall:"R",c:9.6,w:3}],parts:[[11.5,9,11.5,16.1],[11.5,2.4,11.5,6.1]],blocks:[],slopes:[],arr:{
-    "As drawn":{items:[["bed","L",12.5,0,{h:-1}],["bed","X11.5-",12.5,1,{h:-1}],["bed","R",12.5,2,{h:-1}],["desk","L",7,0],["desk","W",6,1],["desk","W",16.5,2],["dresser","L",3.85,0],["dresser","X11.5-",4.3,1],["dresser","X11.5+",12.3,2]],
-      spots:{rug:[[5.75,11.6,4.2,6],[16.6,10.6,4.4,5]],fridge:["X11.5+",4.3],seat:[16.4,5],lamp:[21.6,15.5],plant:[13.1,15.4]}},
-    "Nook bed under window":{items:[["bed","L",12.5,0,{h:-1}],["bed","X11.5-",12.5,1,{h:-1}],["bed","W",15.05,2,{h:-1,noArt:1}],["desk","L",7,0],["desk","W",6,1],["desk","R",11.1,2],["dresser","L",3.85,0],["dresser","X11.5-",4.3,1],["dresser","R",5.8,2]],
-      spots:{rug:[[5.75,11.6,4.2,6],[16.4,9.4,4.6,4.4]],fridge:["X11.5+",4.3],lamp:[21.6,15.5],plant:[19.7,3.1]}}}},
-  // Williams x29: double room + single room behind a notch of closets
-  wilT29:{label:"Triple (two rooms)",w:23.1,d:16.1,n:3,closets:[[6.6,0,3.4,2.4],[12.6,6.7,3.4,2.2],[17.2,6.7,3.4,2.2]],doors:[[2,4.8]],
-    windows:[{wall:"W",c:3,w:3.6},{wall:"W",c:8.6,w:3.6},{wall:"W",c:18.3,w:3.2},{wall:"R",c:11.4,w:2.6}],parts:[[11.7,9,11.7,16.1]],blocks:[[11.7,0,23.1,6.7,8.5]],slopes:[],arr:{
-    "As drawn":{items:[["bed","L",12.5,0,{h:-1}],["bed","X11.7-",12.5,1,{h:-1}],["bed","R",12.6,2,{h:-1}],["desk","L",6.5,0],["desk","W",5.85,1],["desk","X11.7+",13.9,2],["dresser","L",3.05,0],["dresser","X11.7-",4,1],["dresser","X11.7+",10.4,2]],
-      spots:{rug:[[5.85,11.2,4.4,6],[16.6,12,4.6,5]],fridge:["W",16.2],seat:[5.85,4.6],lamp:[18.6,15.5],plant:[14.4,15.4]}}}},
-  // Williams 420: attic triple with dormers and a sloped ceiling
-  wilT420:{label:"Triple (attic, dormers)",w:23.9,d:16.1,n:3,closets:[[11.5,0,3.5,3.4],[8.2,0,3,2,"w"],[20.5,0,3,2,"w"]],doors:[[16.5,19.2]],
-    windows:[{wall:"W",c:5.65,w:3.2},{wall:"W",c:13.9,w:2.4},{wall:"W",c:17.8,w:2.4},{wall:"W",c:21.7,w:2.4}],parts:[],blocks:[[0,10.8,3.2,16.1,5],[8.1,10.8,11.7,16.1,5]],slopes:[[0,3.2,8.3,10.8],[8.1,11.7,8.3,10.8]],arr:{
-    "Dormer beds":{items:[["bed","X3.2+",12.6,0,{h:1}],["bed","R",12.6,1,{h:1}],["bed","L",5.6,2,{h:-1}],["desk","W",14.2,0],["desk","W",18.4,1],["desk","C",6,2],["dresser","Z10.8-",9.9,0],["dresser","R",6.5,1],["dresser","Z10.8-",1.6,2]],
-      spots:{rug:[[12.2,5.8,5,6.6]],fridge:["R",3],seat:[9.4,6.4],lamp:[12.4,10.3],plant:[7.4,15.4]}}}}
-};
-const rng=(a,b,t,skip=[])=>{const o=[];for(let i=a;i<=b;i++)if(!skip.includes(i))o.push([String(i),t]);return o};
-export const HALLS: Record<string, any> ={
-  fenwick:{name:"Fenwick Hall",rooms:[...rng(201,213,"std"),...rng(216,222,"std"),...rng(301,313,"std"),...rng(316,322,"std")]},
-  fitzpatrick:{name:"Fitzpatrick Hall",rooms:[["200","quad"],["201","fit2"],...rng(203,207,"fit2"),...rng(209,217,"fit2"),["221","fit2"],["222","fit2"],["223","fit1"],["224","fit2"],["225","fit2"],["300","quad"],["301","fit2"],...rng(303,307,"fit2"),...rng(309,317,"fit2"),["323","fit1"]]},
-  cheverus:{name:"Cheverus Hall",rooms:[["200","quad"],...rng(201,205,"chev2"),...rng(207,210,"chev2"),["211","quad"],...rng(212,214,"chev2"),...rng(217,219,"chev2")]},
-  williams:{name:"Williams Hall",rooms:[...rng(102,115,"wil2"),...rng(118,122,"wil2"),["123","wilT23"],...rng(201,222,"wil2"),["223","wilT23"],["229","wilT29"],...rng(301,322,"wil2"),["323","wilT23"],["329","wilT29"],["420","wilT420"]]},
-  medeiros:{name:"Medeiros Townhouses",rooms:[["A14","med2"],["B13","med2"],["C13","med2"]]}
-};
+/* Styles, rules and catalog. Floor plans live in /floorplans (see floorplans/README.md). */
+import registry from "@/floorplans/registry.generated.json";
+import { TEMPLATES, autoLayout } from "./layout";
 
+const FLOOR = { hardwood: "oak", tile: "tile", carpet: "carpet" };
+/** Per-hall finishes for the 3D view. */
+export const HP: Record<string, any> = Object.fromEntries(Object.values(registry.halls).map((h) => [h.id, {
+  floor: FLOOR[h.style.floor], fc: h.style.floorColor, wall: h.style.wall, heat: h.style.heat === "radiator" ? "rad" : "base",
+  closet: h.style.closets === "wardrobe" ? "wardrobe" : "built", win: h.style.windows, wood: h.style.wood, trim: h.style.trim, confirmed: h.finishesConfirmed }]));
+
+function expand(t) {
+  const { w, d } = t.size, tpl = t.template ? TEMPLATES[t.template](w, d) : { geometry: {}, layouts: {} }, g = tpl.geometry;
+  const geo = {
+    w, d, n: t.occupancy,
+    closets: t.closets ? t.closets.map((c) => [c.x, c.z, c.w, c.d, c.type === "wardrobe" ? "w" : undefined]) : g.closets ?? [],
+    doors: t.doors ? t.doors.map((x) => [x.from, x.to]) : g.doors ?? [],
+    windows: t.windows ? t.windows.map((x) => ({ wall: x.wall, c: x.center, w: x.width })) : g.windows ?? [],
+    parts: t.partitions ? t.partitions.map((p) => [...p.from, ...p.to]) : g.parts ?? [],
+    blocks: (t.blocks ?? []).map((b) => [b.x0, b.z0, b.x1, b.z1, b.height]),
+    slopes: (t.slopes ?? []).map((s) => [s.x0, s.x1, s.z0, s.z1]),
+  };
+  const arr = t.layouts && t.layouts !== "auto" ? t.layouts : t.layouts === "auto" || !Object.keys(tpl.layouts).length ? { "Auto-arranged": autoLayout(geo) } : tpl.layouts;
+  return { ...geo, label: t.label, arr, confirmed: t.confirmed !== false, source: t.source, radiators: t.radiators ?? [], outlets: t.outlets ?? [], builtIns: t.builtIns ?? [] };
+}
+/** Room types by id ("hall/type"), expanded with geometry and furniture layouts. */
+export const T: Record<string, any> = Object.fromEntries(Object.entries(registry.types).map(([id, t]) => [id, expand(t)]));
+/** Halls with their room numbers: rooms = [[number, typeId], ...]. */
+export const HALLS: Record<string, any> = Object.fromEntries(Object.values(registry.halls).map((h) => [h.id, { name: h.name, campus: h.campus, rooms: h.rooms }]));
 /* ---------- Styles ---------- */
 export const STYLES: Record<string, any> ={
   c:{name:"Cozy",blurb:"Knits, warm light",pal:{bedding:"#dccbb4",accent:"#b5643c",rug:"#efe6da",art:"#7a5a44",curt:"#cdb79c"}},

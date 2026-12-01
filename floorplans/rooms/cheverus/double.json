@@ -1,0 +1,33 @@
+{
+  "id": "cheverus/double",
+  "hall": "cheverus",
+  "label": "Double",
+  "occupancy": 2,
+  "rooms": [
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "207",
+    "208",
+    "209",
+    "210",
+    "212",
+    "213",
+    "214",
+    "217",
+    "218",
+    "219"
+  ],
+  "size": {
+    "w": 11.6,
+    "d": 16.6
+  },
+  "template": "double",
+  "source": {
+    "pdf": "Cheverus_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft"
+  }
+}

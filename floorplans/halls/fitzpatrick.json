@@ -1,0 +1,16 @@
+{
+  "id": "fitzpatrick",
+  "name": "Fitzpatrick Hall",
+  "campus": "Upper Campus",
+  "style": {
+    "floor": "tile",
+    "floorColor": "#d6d0c4",
+    "wall": "#eceae4",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#a8825a",
+    "trim": "#f4f2ee"
+  },
+  "finishesConfirmed": true
+}

@@ -1,0 +1,21 @@
+{
+  "id": "xavier/triple-open",
+  "hall": "xavier",
+  "label": "Triple",
+  "occupancy": 3,
+  "rooms": [
+    "125A",
+    "125B"
+  ],
+  "size": {
+    "w": 18,
+    "d": 16.2
+  },
+  "template": "triple-open",
+  "confirmed": false,
+  "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+  }
+}

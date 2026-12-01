@@ -1,0 +1,23 @@
+{
+  "id": "xavier/single",
+  "hall": "xavier",
+  "label": "Single",
+  "occupancy": 1,
+  "rooms": [
+    "142",
+    "242",
+    "342",
+    "230",
+    "330"
+  ],
+  "size": {
+    "w": 8.4,
+    "d": 16.2
+  },
+  "template": "single",
+  "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+  }
+}

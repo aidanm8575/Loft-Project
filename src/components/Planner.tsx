@@ -129,7 +129,7 @@ export default function Planner({ planId }: { planId: string }) {
           <div dangerouslySetInnerHTML={{ __html: planSvg({ ...d, fps }) }} />
           <p className="lbl" style={{ margin: "10px 0 6px" }}>Furniture layout</p>
           <div className="seg">{Object.keys(d.rt.arr).map((a) => <button key={a} aria-pressed={a === d.an} onClick={() => set({ arr: a })}>{a}</button>)}</div>
-          <p className="note">{d.rt.label} for {d.rt.n}, {hp[HP[S.hall]?.floor]}{HP[S.hall]?.heat === "rad" ? ", cast-iron radiators" : ", baseboard heat"}{HP[S.hall]?.closet === "wardrobe" ? ", wardrobes" : ""}. Measured from BC&apos;s scaled plan; allow ±6″. Red = beds, gold = closets, blue = windows.</p>
+          <p className="note">{d.rt.label} for {d.rt.n}, {hp[HP[S.hall]?.floor]}{HP[S.hall]?.heat === "rad" ? ", cast-iron radiators" : ", baseboard heat"}{HP[S.hall]?.closet === "wardrobe" ? ", wardrobes" : ""}. {d.rt.confirmed ? " Measured from BC’s scaled plan; allow ±6″." : " Approximate layout: some details still need confirming."} Red = beds, gold = closets, blue = windows.</p>
         </div>
         <div className="card"><h2>Pick a vibe</h2>
           <div className="vibes">{Object.entries(STYLES).map(([k, s]: any) =>

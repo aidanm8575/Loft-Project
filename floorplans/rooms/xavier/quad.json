@@ -1,0 +1,20 @@
+{
+  "id": "xavier/quad",
+  "hall": "xavier",
+  "label": "Quad (two connected rooms)",
+  "occupancy": 4,
+  "rooms": [
+    "353"
+  ],
+  "size": {
+    "w": 20,
+    "d": 16.2
+  },
+  "template": "quad",
+  "confirmed": false,
+  "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+  }
+}

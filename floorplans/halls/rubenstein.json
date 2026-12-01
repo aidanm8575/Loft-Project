@@ -1,0 +1,16 @@
+{
+  "id": "rubenstein",
+  "name": "Rubenstein Hall",
+  "campus": "Lower Campus",
+  "style": {
+    "floor": "carpet",
+    "floorColor": "#8d8a85",
+    "wall": "#ecebe7",
+    "heat": "baseboard",
+    "closets": "wardrobe",
+    "windows": "wide",
+    "wood": "#b8946a",
+    "trim": "#f6f5f2"
+  },
+  "finishesConfirmed": false
+}

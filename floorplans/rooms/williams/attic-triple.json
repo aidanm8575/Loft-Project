@@ -1,0 +1,196 @@
+{
+  "id": "williams/attic-triple",
+  "hall": "williams",
+  "label": "Triple (attic, dormers)",
+  "occupancy": 3,
+  "size": {
+    "w": 23.9,
+    "d": 16.1
+  },
+  "closets": [
+    {
+      "x": 11.5,
+      "z": 0,
+      "w": 3.5,
+      "d": 3.4
+    },
+    {
+      "x": 8.2,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 20.5,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    }
+  ],
+  "doors": [
+    {
+      "wall": "C",
+      "from": 16.5,
+      "to": 19.2
+    }
+  ],
+  "windows": [
+    {
+      "wall": "W",
+      "center": 5.65,
+      "width": 3.2
+    },
+    {
+      "wall": "W",
+      "center": 13.9,
+      "width": 2.4
+    },
+    {
+      "wall": "W",
+      "center": 17.8,
+      "width": 2.4
+    },
+    {
+      "wall": "W",
+      "center": 21.7,
+      "width": 2.4
+    }
+  ],
+  "blocks": [
+    {
+      "x0": 0,
+      "z0": 10.8,
+      "x1": 3.2,
+      "z1": 16.1,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 8.1,
+      "z0": 10.8,
+      "x1": 11.7,
+      "z1": 16.1,
+      "height": 5,
+      "why": "attic knee wall"
+    }
+  ],
+  "slopes": [
+    {
+      "x0": 0,
+      "x1": 3.2,
+      "z0": 8.3,
+      "z1": 10.8
+    },
+    {
+      "x0": 8.1,
+      "x1": 11.7,
+      "z0": 8.3,
+      "z1": 10.8
+    }
+  ],
+  "layouts": {
+    "Dormer beds": {
+      "items": [
+        [
+          "bed",
+          "X3.2+",
+          12.6,
+          0,
+          {
+            "h": 1
+          }
+        ],
+        [
+          "bed",
+          "R",
+          12.6,
+          1,
+          {
+            "h": 1
+          }
+        ],
+        [
+          "bed",
+          "L",
+          5.6,
+          2,
+          {
+            "h": -1
+          }
+        ],
+        [
+          "desk",
+          "W",
+          14.2,
+          0
+        ],
+        [
+          "desk",
+          "W",
+          18.4,
+          1
+        ],
+        [
+          "desk",
+          "C",
+          6,
+          2
+        ],
+        [
+          "dresser",
+          "Z10.8-",
+          9.9,
+          0
+        ],
+        [
+          "dresser",
+          "R",
+          6.5,
+          1
+        ],
+        [
+          "dresser",
+          "Z10.8-",
+          1.6,
+          2
+        ]
+      ],
+      "spots": {
+        "rug": [
+          [
+            12.2,
+            5.8,
+            5,
+            6.6
+          ]
+        ],
+        "fridge": [
+          "R",
+          3
+        ],
+        "seat": [
+          9.4,
+          6.4
+        ],
+        "lamp": [
+          12.4,
+          10.3
+        ],
+        "plant": [
+          7.4,
+          15.4
+        ]
+      }
+    }
+  },
+  "rooms": [
+    "420"
+  ],
+  "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+  }
+}

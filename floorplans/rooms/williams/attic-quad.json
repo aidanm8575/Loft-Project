@@ -1,0 +1,141 @@
+{
+  "id": "williams/attic-quad",
+  "hall": "williams",
+  "label": "Quad (attic, dormers)",
+  "occupancy": 4,
+  "size": {
+    "w": 25,
+    "d": 16.1
+  },
+  "confirmed": false,
+  "closets": [
+    {
+      "x": 0,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 3.2,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 17,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    },
+    {
+      "x": 21.8,
+      "z": 0,
+      "w": 3,
+      "d": 2,
+      "type": "wardrobe"
+    }
+  ],
+  "doors": [
+    {
+      "wall": "C",
+      "from": 11,
+      "to": 14
+    }
+  ],
+  "windows": [
+    {
+      "wall": "W",
+      "center": 4.6,
+      "width": 3
+    },
+    {
+      "wall": "W",
+      "center": 12.5,
+      "width": 3
+    },
+    {
+      "wall": "W",
+      "center": 20.4,
+      "width": 3
+    }
+  ],
+  "blocks": [
+    {
+      "x0": 0,
+      "z0": 10.8,
+      "x1": 2.2,
+      "z1": 16.1,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 7,
+      "z0": 10.8,
+      "x1": 10.1,
+      "z1": 16.1,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 14.9,
+      "z0": 10.8,
+      "x1": 18,
+      "z1": 16.1,
+      "height": 5,
+      "why": "attic knee wall"
+    },
+    {
+      "x0": 22.8,
+      "z0": 10.8,
+      "x1": 25,
+      "z1": 16.1,
+      "height": 5,
+      "why": "attic knee wall"
+    }
+  ],
+  "slopes": [
+    {
+      "x0": 0,
+      "x1": 2.2,
+      "z0": 8.3,
+      "z1": 10.8
+    },
+    {
+      "x0": 7,
+      "x1": 10.1,
+      "z0": 8.3,
+      "z1": 10.8
+    },
+    {
+      "x0": 14.9,
+      "x1": 18,
+      "z0": 8.3,
+      "z1": 10.8
+    },
+    {
+      "x0": 22.8,
+      "x1": 25,
+      "z0": 8.3,
+      "z1": 10.8
+    }
+  ],
+  "layouts": "auto",
+  "rooms": [
+    "402",
+    "406",
+    "408",
+    "410",
+    "412",
+    "416",
+    "418"
+  ],
+  "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: dormer positions vary by room."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cheverus",
+  "name": "Cheverus Hall",
+  "campus": "Upper Campus",
+  "style": {
+    "floor": "hardwood",
+    "floorColor": "#b0814f",
+    "wall": "#f1ebdf",
+    "heat": "radiator",
+    "closets": "wardrobe",
+    "windows": "tall",
+    "wood": "#8f6a48",
+    "trim": "#ffffff"
+  },
+  "finishesConfirmed": true
+}

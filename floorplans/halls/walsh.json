@@ -1,0 +1,16 @@
+{
+  "id": "walsh",
+  "name": "Walsh Hall",
+  "campus": "Lower Campus",
+  "style": {
+    "floor": "carpet",
+    "floorColor": "#8a8780",
+    "wall": "#ecebe7",
+    "heat": "baseboard",
+    "closets": "wardrobe",
+    "windows": "wide",
+    "wood": "#b8946a",
+    "trim": "#f6f5f2"
+  },
+  "finishesConfirmed": false
+}

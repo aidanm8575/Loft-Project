@@ -1,0 +1,16 @@
+{
+  "id": "roncalli",
+  "name": "Roncalli Hall",
+  "campus": "Upper Campus",
+  "style": {
+    "floor": "tile",
+    "floorColor": "#ddd5c6",
+    "wall": "#eeeae2",
+    "heat": "radiator",
+    "closets": "built-in",
+    "windows": "tall",
+    "wood": "#a8825a",
+    "trim": "#ffffff"
+  },
+  "finishesConfirmed": false
+}

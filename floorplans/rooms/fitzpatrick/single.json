@@ -1,0 +1,20 @@
+{
+  "id": "fitzpatrick/single",
+  "hall": "fitzpatrick",
+  "label": "Single",
+  "occupancy": 1,
+  "rooms": [
+    "223",
+    "323"
+  ],
+  "size": {
+    "w": 8.3,
+    "d": 16.3
+  },
+  "template": "single",
+  "source": {
+    "pdf": "Fitzpatrick_All_Floors.pdf",
+    "pages": "2-3",
+    "scale": "1/16 in = 1 ft"
+  }
+}

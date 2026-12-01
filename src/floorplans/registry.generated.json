@@ -1,0 +1,7302 @@
+{
+ "halls": {
+  "cheverus": {
+   "id": "cheverus",
+   "name": "Cheverus Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "hardwood",
+    "floorColor": "#b0814f",
+    "wall": "#f1ebdf",
+    "heat": "radiator",
+    "closets": "wardrobe",
+    "windows": "tall",
+    "wood": "#8f6a48",
+    "trim": "#ffffff"
+   },
+   "finishesConfirmed": true,
+   "rooms": [
+    [
+     "200",
+     "cheverus/quad"
+    ],
+    [
+     "201",
+     "cheverus/double"
+    ],
+    [
+     "202",
+     "cheverus/double"
+    ],
+    [
+     "203",
+     "cheverus/double"
+    ],
+    [
+     "204",
+     "cheverus/double"
+    ],
+    [
+     "205",
+     "cheverus/double"
+    ],
+    [
+     "207",
+     "cheverus/double"
+    ],
+    [
+     "208",
+     "cheverus/double"
+    ],
+    [
+     "209",
+     "cheverus/double"
+    ],
+    [
+     "210",
+     "cheverus/double"
+    ],
+    [
+     "211",
+     "cheverus/quad"
+    ],
+    [
+     "212",
+     "cheverus/double"
+    ],
+    [
+     "213",
+     "cheverus/double"
+    ],
+    [
+     "214",
+     "cheverus/double"
+    ],
+    [
+     "217",
+     "cheverus/double"
+    ],
+    [
+     "218",
+     "cheverus/double"
+    ],
+    [
+     "219",
+     "cheverus/double"
+    ]
+   ]
+  },
+  "fenwick": {
+   "id": "fenwick",
+   "name": "Fenwick Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "tile",
+    "floorColor": "#e4dccd",
+    "wall": "#efebe3",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#b48a5e",
+    "trim": "#f7f5f0"
+   },
+   "finishesConfirmed": true,
+   "rooms": [
+    [
+     "201",
+     "fenwick/double"
+    ],
+    [
+     "202",
+     "fenwick/double"
+    ],
+    [
+     "203",
+     "fenwick/double"
+    ],
+    [
+     "204",
+     "fenwick/double"
+    ],
+    [
+     "205",
+     "fenwick/double"
+    ],
+    [
+     "206",
+     "fenwick/double"
+    ],
+    [
+     "207",
+     "fenwick/double"
+    ],
+    [
+     "208",
+     "fenwick/double"
+    ],
+    [
+     "209",
+     "fenwick/double"
+    ],
+    [
+     "210",
+     "fenwick/double"
+    ],
+    [
+     "211",
+     "fenwick/double"
+    ],
+    [
+     "212",
+     "fenwick/double"
+    ],
+    [
+     "213",
+     "fenwick/double"
+    ],
+    [
+     "216",
+     "fenwick/double"
+    ],
+    [
+     "217",
+     "fenwick/double"
+    ],
+    [
+     "218",
+     "fenwick/double"
+    ],
+    [
+     "219",
+     "fenwick/double"
+    ],
+    [
+     "220",
+     "fenwick/double"
+    ],
+    [
+     "221",
+     "fenwick/double"
+    ],
+    [
+     "222",
+     "fenwick/double"
+    ],
+    [
+     "301",
+     "fenwick/double"
+    ],
+    [
+     "302",
+     "fenwick/double"
+    ],
+    [
+     "303",
+     "fenwick/double"
+    ],
+    [
+     "304",
+     "fenwick/double"
+    ],
+    [
+     "305",
+     "fenwick/double"
+    ],
+    [
+     "306",
+     "fenwick/double"
+    ],
+    [
+     "307",
+     "fenwick/double"
+    ],
+    [
+     "308",
+     "fenwick/double"
+    ],
+    [
+     "309",
+     "fenwick/double"
+    ],
+    [
+     "310",
+     "fenwick/double"
+    ],
+    [
+     "311",
+     "fenwick/double"
+    ],
+    [
+     "312",
+     "fenwick/double"
+    ],
+    [
+     "313",
+     "fenwick/double"
+    ],
+    [
+     "316",
+     "fenwick/double"
+    ],
+    [
+     "317",
+     "fenwick/double"
+    ],
+    [
+     "318",
+     "fenwick/double"
+    ],
+    [
+     "319",
+     "fenwick/double"
+    ],
+    [
+     "320",
+     "fenwick/double"
+    ],
+    [
+     "321",
+     "fenwick/double"
+    ],
+    [
+     "322",
+     "fenwick/double"
+    ]
+   ]
+  },
+  "fitzpatrick": {
+   "id": "fitzpatrick",
+   "name": "Fitzpatrick Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "tile",
+    "floorColor": "#d6d0c4",
+    "wall": "#eceae4",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#a8825a",
+    "trim": "#f4f2ee"
+   },
+   "finishesConfirmed": true,
+   "rooms": [
+    [
+     "200",
+     "fitzpatrick/quad"
+    ],
+    [
+     "201",
+     "fitzpatrick/double"
+    ],
+    [
+     "203",
+     "fitzpatrick/double"
+    ],
+    [
+     "204",
+     "fitzpatrick/double"
+    ],
+    [
+     "205",
+     "fitzpatrick/double"
+    ],
+    [
+     "206",
+     "fitzpatrick/double"
+    ],
+    [
+     "207",
+     "fitzpatrick/double"
+    ],
+    [
+     "209",
+     "fitzpatrick/double"
+    ],
+    [
+     "210",
+     "fitzpatrick/double"
+    ],
+    [
+     "211",
+     "fitzpatrick/double"
+    ],
+    [
+     "212",
+     "fitzpatrick/double"
+    ],
+    [
+     "213",
+     "fitzpatrick/double"
+    ],
+    [
+     "214",
+     "fitzpatrick/double"
+    ],
+    [
+     "215",
+     "fitzpatrick/double"
+    ],
+    [
+     "216",
+     "fitzpatrick/double"
+    ],
+    [
+     "217",
+     "fitzpatrick/double"
+    ],
+    [
+     "221",
+     "fitzpatrick/double"
+    ],
+    [
+     "222",
+     "fitzpatrick/double"
+    ],
+    [
+     "223",
+     "fitzpatrick/single"
+    ],
+    [
+     "224",
+     "fitzpatrick/double"
+    ],
+    [
+     "225",
+     "fitzpatrick/double"
+    ],
+    [
+     "300",
+     "fitzpatrick/quad"
+    ],
+    [
+     "301",
+     "fitzpatrick/double"
+    ],
+    [
+     "303",
+     "fitzpatrick/double"
+    ],
+    [
+     "304",
+     "fitzpatrick/double"
+    ],
+    [
+     "305",
+     "fitzpatrick/double"
+    ],
+    [
+     "306",
+     "fitzpatrick/double"
+    ],
+    [
+     "307",
+     "fitzpatrick/double"
+    ],
+    [
+     "309",
+     "fitzpatrick/double"
+    ],
+    [
+     "310",
+     "fitzpatrick/double"
+    ],
+    [
+     "311",
+     "fitzpatrick/double"
+    ],
+    [
+     "312",
+     "fitzpatrick/double"
+    ],
+    [
+     "313",
+     "fitzpatrick/double"
+    ],
+    [
+     "314",
+     "fitzpatrick/double"
+    ],
+    [
+     "315",
+     "fitzpatrick/double"
+    ],
+    [
+     "316",
+     "fitzpatrick/double"
+    ],
+    [
+     "317",
+     "fitzpatrick/double"
+    ],
+    [
+     "323",
+     "fitzpatrick/single"
+    ]
+   ]
+  },
+  "medeiros": {
+   "id": "medeiros",
+   "name": "Medeiros Townhouses",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "carpet",
+    "floorColor": "#8f8b84",
+    "wall": "#ecebe7",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#b8946a",
+    "trim": "#f6f5f2"
+   },
+   "finishesConfirmed": true,
+   "rooms": [
+    [
+     "A14",
+     "medeiros/bedroom-double"
+    ],
+    [
+     "B13",
+     "medeiros/bedroom-double"
+    ],
+    [
+     "C13",
+     "medeiros/bedroom-double"
+    ]
+   ]
+  },
+  "roncalli": {
+   "id": "roncalli",
+   "name": "Roncalli Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "tile",
+    "floorColor": "#ddd5c6",
+    "wall": "#eeeae2",
+    "heat": "radiator",
+    "closets": "built-in",
+    "windows": "tall",
+    "wood": "#a8825a",
+    "trim": "#ffffff"
+   },
+   "finishesConfirmed": false,
+   "rooms": [
+    [
+     "101",
+     "roncalli/double"
+    ],
+    [
+     "102",
+     "roncalli/double"
+    ],
+    [
+     "103",
+     "roncalli/double"
+    ],
+    [
+     "104",
+     "roncalli/double"
+    ],
+    [
+     "105",
+     "roncalli/double"
+    ],
+    [
+     "106",
+     "roncalli/double"
+    ],
+    [
+     "107",
+     "roncalli/double"
+    ],
+    [
+     "108",
+     "roncalli/double"
+    ],
+    [
+     "110",
+     "roncalli/double"
+    ],
+    [
+     "111",
+     "roncalli/double"
+    ],
+    [
+     "112",
+     "roncalli/double"
+    ],
+    [
+     "113",
+     "roncalli/double"
+    ],
+    [
+     "114",
+     "roncalli/double"
+    ],
+    [
+     "115",
+     "roncalli/double"
+    ],
+    [
+     "116",
+     "roncalli/double"
+    ],
+    [
+     "117",
+     "roncalli/double"
+    ],
+    [
+     "118",
+     "roncalli/double"
+    ],
+    [
+     "119",
+     "roncalli/double"
+    ],
+    [
+     "120",
+     "roncalli/double"
+    ],
+    [
+     "129",
+     "roncalli/x29-quad"
+    ],
+    [
+     "201",
+     "roncalli/double"
+    ],
+    [
+     "202",
+     "roncalli/double"
+    ],
+    [
+     "203",
+     "roncalli/double"
+    ],
+    [
+     "204",
+     "roncalli/double"
+    ],
+    [
+     "205",
+     "roncalli/double"
+    ],
+    [
+     "206",
+     "roncalli/double"
+    ],
+    [
+     "207",
+     "roncalli/double"
+    ],
+    [
+     "208",
+     "roncalli/double"
+    ],
+    [
+     "209",
+     "roncalli/double"
+    ],
+    [
+     "210",
+     "roncalli/double"
+    ],
+    [
+     "211",
+     "roncalli/double"
+    ],
+    [
+     "212",
+     "roncalli/double"
+    ],
+    [
+     "213",
+     "roncalli/double"
+    ],
+    [
+     "214",
+     "roncalli/double"
+    ],
+    [
+     "215",
+     "roncalli/double"
+    ],
+    [
+     "216",
+     "roncalli/double"
+    ],
+    [
+     "217",
+     "roncalli/double"
+    ],
+    [
+     "218",
+     "roncalli/double"
+    ],
+    [
+     "219",
+     "roncalli/double"
+    ],
+    [
+     "220",
+     "roncalli/double"
+    ],
+    [
+     "221",
+     "roncalli/double"
+    ],
+    [
+     "222",
+     "roncalli/double"
+    ],
+    [
+     "223",
+     "roncalli/x23-triple"
+    ],
+    [
+     "229",
+     "roncalli/x29-quad"
+    ],
+    [
+     "301",
+     "roncalli/double"
+    ],
+    [
+     "302",
+     "roncalli/double"
+    ],
+    [
+     "303",
+     "roncalli/double"
+    ],
+    [
+     "304",
+     "roncalli/double"
+    ],
+    [
+     "305",
+     "roncalli/double"
+    ],
+    [
+     "306",
+     "roncalli/double"
+    ],
+    [
+     "307",
+     "roncalli/double"
+    ],
+    [
+     "308",
+     "roncalli/double"
+    ],
+    [
+     "309",
+     "roncalli/double"
+    ],
+    [
+     "310",
+     "roncalli/double"
+    ],
+    [
+     "311",
+     "roncalli/double"
+    ],
+    [
+     "312",
+     "roncalli/double"
+    ],
+    [
+     "313",
+     "roncalli/double"
+    ],
+    [
+     "314",
+     "roncalli/double"
+    ],
+    [
+     "315",
+     "roncalli/double"
+    ],
+    [
+     "316",
+     "roncalli/double"
+    ],
+    [
+     "317",
+     "roncalli/double"
+    ],
+    [
+     "318",
+     "roncalli/double"
+    ],
+    [
+     "319",
+     "roncalli/double"
+    ],
+    [
+     "320",
+     "roncalli/double"
+    ],
+    [
+     "321",
+     "roncalli/double"
+    ],
+    [
+     "322",
+     "roncalli/double"
+    ],
+    [
+     "323",
+     "roncalli/x23-triple"
+    ],
+    [
+     "329",
+     "roncalli/x29-quad"
+    ],
+    [
+     "402",
+     "roncalli/attic-quad"
+    ],
+    [
+     "406",
+     "roncalli/attic-quad"
+    ],
+    [
+     "408",
+     "roncalli/attic-quad"
+    ],
+    [
+     "410",
+     "roncalli/attic-quad"
+    ],
+    [
+     "412",
+     "roncalli/attic-quad"
+    ],
+    [
+     "416",
+     "roncalli/attic-quad"
+    ],
+    [
+     "418",
+     "roncalli/attic-quad"
+    ],
+    [
+     "420",
+     "roncalli/attic-triple"
+    ]
+   ]
+  },
+  "rubenstein": {
+   "id": "rubenstein",
+   "name": "Rubenstein Hall",
+   "campus": "Lower Campus",
+   "style": {
+    "floor": "carpet",
+    "floorColor": "#8d8a85",
+    "wall": "#ecebe7",
+    "heat": "baseboard",
+    "closets": "wardrobe",
+    "windows": "wide",
+    "wood": "#b8946a",
+    "trim": "#f6f5f2"
+   },
+   "finishesConfirmed": false,
+   "rooms": [
+    [
+     "C21A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C21B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C21C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C22A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C22B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C22C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C22D",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C23A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C23B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C23C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C24A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C24B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C24C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C25A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C25B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C25C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C26A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C26B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C26C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C31A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C31B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C31C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C32A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C32B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C32C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C33A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C33B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C33C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C34A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C34B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C34C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C35A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C35B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C35C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C36A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C36B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C36C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C41A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C41B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C41C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C42A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C42B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C42C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C43A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C43B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C43C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C44A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C44B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C44C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C45A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C45B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C45C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C46A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C46B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C46C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C51A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C51B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C51C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C52A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C52B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C52C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C53A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C53B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C53C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C54A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C54B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C54C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C55A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C55B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C55C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C56A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C56B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C56C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C61A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C61B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C61C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C62A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C62B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C62C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C63A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C63B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C63C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C64A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C64B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C64C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C65A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C65B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C65C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C66A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "C66B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "C66C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D02A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D02B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D02C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D04A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D04B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D04C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D06A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D06B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D11A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D11B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D11C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D12A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D12B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D12C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D13A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D13B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D13C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D14A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D14B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D14C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D15A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D15B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D16A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D16B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D21A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D21B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D21C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D22A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D22B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D22C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D23A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D23B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D23C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D24A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D24B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D24C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D25A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D25B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D26A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D31A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D31B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D31C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D32A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D32B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D32C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D33A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D33B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D33C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D34A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D34B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D34C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D36A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D36B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D41A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D41B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D41C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D42A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D42B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D42C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D43A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D43B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D43C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D44A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D44B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D44C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D45A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D45B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D46A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D46B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D51A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D51B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D51C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D52A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D52B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D52C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D53A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D53B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D53C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D54A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D54B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D54C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D55A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D55B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D56A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D56B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D61A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D61B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D61C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D62A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D62B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D62C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D63A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D63B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D63C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D64A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D64B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D64C",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D65A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D65B",
+     "rubenstein/bedroom"
+    ],
+    [
+     "D66A",
+     "rubenstein/bedroom-large"
+    ],
+    [
+     "D66B",
+     "rubenstein/bedroom"
+    ]
+   ]
+  },
+  "walsh": {
+   "id": "walsh",
+   "name": "Walsh Hall",
+   "campus": "Lower Campus",
+   "style": {
+    "floor": "carpet",
+    "floorColor": "#8a8780",
+    "wall": "#ecebe7",
+    "heat": "baseboard",
+    "closets": "wardrobe",
+    "windows": "wide",
+    "wood": "#b8946a",
+    "trim": "#f6f5f2"
+   },
+   "finishesConfirmed": false,
+   "rooms": [
+    [
+     "110A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "114A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "114B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "116A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "116B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "117A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "118A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "118B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "120A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "120B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "120C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "120D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "121A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "121B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "121C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "121D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "122A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "122B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "122C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "122D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "123A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "123B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "123C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "123D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "125A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "125B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "125C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "125D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "201A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "201B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "202A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "203A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "203B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "203C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "203D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "204A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "204B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "204C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "204D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "205A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "205B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "205C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "205D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "206A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "206B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "206C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "206D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "207A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "207B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "207C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "207D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "208A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "208B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "209A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "209B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "209C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "209D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "213A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "214A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "214B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "215A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "215B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "216A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "216B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "217A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "217B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "218A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "218B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "220A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "220B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "220C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "220D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "221A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "221B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "221C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "221D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "222A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "222B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "222C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "222D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "223A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "223B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "223C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "223D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "224A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "224B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "224C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "224D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "225A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "225B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "225C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "225D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "300A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "301A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "301B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "302A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "303A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "303B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "303C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "303D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "304A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "304B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "304C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "304D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "305A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "305B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "305C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "305D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "306A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "306B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "306C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "306D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "307A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "307B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "307C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "307D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "308A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "308B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "309A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "309B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "309C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "309D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "313A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "313B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "314A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "314B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "315A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "315B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "316A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "316B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "317A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "317B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "318A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "318B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "320A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "320B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "320C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "320D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "321A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "321B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "321C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "321D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "322A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "322B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "322C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "322D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "323A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "323B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "323C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "323D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "324A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "324B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "324C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "324D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "325A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "325B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "325C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "325D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "401A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "401B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "401C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "401D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "402A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "403A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "403B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "403C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "403D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "404A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "404B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "404C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "404D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "405A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "405B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "405C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "405D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "406A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "406B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "406C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "406D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "407A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "407B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "407C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "407D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "408A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "408B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "409A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "409B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "409C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "409D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "413A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "413B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "414A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "414B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "415A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "415B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "416A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "416B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "417A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "417B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "418A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "418B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "420A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "420B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "420C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "421A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "421B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "421C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "421D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "422A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "422B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "422C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "422D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "423A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "423B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "423C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "423D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "424A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "424B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "424C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "424D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "425A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "425B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "425C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "425D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "501A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "501B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "501C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "501D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "502A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "503A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "503B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "503C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "503D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "504A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "504B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "504C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "504D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "505A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "505B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "505C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "505D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "506A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "506B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "506C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "506D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "507A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "507B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "507C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "507D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "508A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "508B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "509A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "509B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "509C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "509D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "511A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "513A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "513B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "514A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "514B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "515A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "515B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "516A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "516B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "517A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "517B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "518A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "518B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "601A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "601B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "601C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "601D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "602A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "603A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "603B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "603C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "603D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "604A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "604B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "604C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "604D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "605A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "605B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "605C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "605D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "606A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "606B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "606C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "606D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "607A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "607B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "607C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "607D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "608A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "608B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "609A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "609B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "609C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "609D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "610A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "612A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "613A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "613B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "614A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "614B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "615A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "615B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "616A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "616B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "617A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "617B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "618A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "618B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "701A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "701B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "701C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "701D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "702A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "702B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "703A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "703B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "703C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "703D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "704A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "704B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "704C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "704D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "705A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "705B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "705C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "705D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "706A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "706B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "706C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "706D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "707A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "707B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "707C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "707D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "709A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "709B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "709C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "709D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "801A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "801B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "802A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "802B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "803A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "803B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "803C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "803D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "804A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "804B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "804C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "804D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "805A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "805B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "805C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "805D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "806A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "806B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "806C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "806D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "807A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "807B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "807C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "807D",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "809A",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "809B",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "809C",
+     "walsh/suite-bedroom"
+    ],
+    [
+     "809D",
+     "walsh/suite-bedroom"
+    ]
+   ]
+  },
+  "welch": {
+   "id": "welch",
+   "name": "Welch Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "tile",
+    "floorColor": "#dcd6ca",
+    "wall": "#edeae3",
+    "heat": "radiator",
+    "closets": "built-in",
+    "windows": "tall",
+    "wood": "#a8825a",
+    "trim": "#ffffff"
+   },
+   "finishesConfirmed": false,
+   "rooms": [
+    [
+     "101",
+     "welch/double"
+    ],
+    [
+     "102",
+     "welch/double"
+    ],
+    [
+     "103",
+     "welch/double"
+    ],
+    [
+     "104",
+     "welch/double"
+    ],
+    [
+     "105",
+     "welch/double"
+    ],
+    [
+     "106",
+     "welch/double"
+    ],
+    [
+     "107",
+     "welch/double"
+    ],
+    [
+     "108",
+     "welch/double"
+    ],
+    [
+     "109",
+     "welch/double"
+    ],
+    [
+     "110",
+     "welch/double"
+    ],
+    [
+     "111",
+     "welch/double"
+    ],
+    [
+     "112",
+     "welch/double"
+    ],
+    [
+     "113",
+     "welch/double"
+    ],
+    [
+     "114",
+     "welch/double"
+    ],
+    [
+     "115",
+     "welch/double"
+    ],
+    [
+     "119",
+     "welch/double"
+    ],
+    [
+     "120",
+     "welch/double"
+    ],
+    [
+     "121",
+     "welch/double"
+    ],
+    [
+     "122",
+     "welch/double"
+    ],
+    [
+     "123",
+     "welch/x23-quad"
+    ],
+    [
+     "129",
+     "welch/x29-quad"
+    ],
+    [
+     "201",
+     "welch/double"
+    ],
+    [
+     "202",
+     "welch/double"
+    ],
+    [
+     "203",
+     "welch/double"
+    ],
+    [
+     "204",
+     "welch/double"
+    ],
+    [
+     "205",
+     "welch/double"
+    ],
+    [
+     "206",
+     "welch/double"
+    ],
+    [
+     "207",
+     "welch/double"
+    ],
+    [
+     "208",
+     "welch/double"
+    ],
+    [
+     "209",
+     "welch/double"
+    ],
+    [
+     "210",
+     "welch/double"
+    ],
+    [
+     "211",
+     "welch/double"
+    ],
+    [
+     "212",
+     "welch/double"
+    ],
+    [
+     "213",
+     "welch/double"
+    ],
+    [
+     "214",
+     "welch/double"
+    ],
+    [
+     "215",
+     "welch/double"
+    ],
+    [
+     "216",
+     "welch/double"
+    ],
+    [
+     "217",
+     "welch/double"
+    ],
+    [
+     "218",
+     "welch/double"
+    ],
+    [
+     "219",
+     "welch/double"
+    ],
+    [
+     "220",
+     "welch/double"
+    ],
+    [
+     "221",
+     "welch/double"
+    ],
+    [
+     "222",
+     "welch/double"
+    ],
+    [
+     "223",
+     "welch/x23-quad"
+    ],
+    [
+     "229",
+     "welch/x29-quad"
+    ],
+    [
+     "301",
+     "welch/double"
+    ],
+    [
+     "302",
+     "welch/double"
+    ],
+    [
+     "303",
+     "welch/double"
+    ],
+    [
+     "304",
+     "welch/double"
+    ],
+    [
+     "305",
+     "welch/double"
+    ],
+    [
+     "306",
+     "welch/double"
+    ],
+    [
+     "307",
+     "welch/double"
+    ],
+    [
+     "308",
+     "welch/double"
+    ],
+    [
+     "309",
+     "welch/double"
+    ],
+    [
+     "310",
+     "welch/double"
+    ],
+    [
+     "311",
+     "welch/double"
+    ],
+    [
+     "312",
+     "welch/double"
+    ],
+    [
+     "313",
+     "welch/double"
+    ],
+    [
+     "314",
+     "welch/double"
+    ],
+    [
+     "315",
+     "welch/double"
+    ],
+    [
+     "316",
+     "welch/double"
+    ],
+    [
+     "317",
+     "welch/double"
+    ],
+    [
+     "318",
+     "welch/double"
+    ],
+    [
+     "319",
+     "welch/double"
+    ],
+    [
+     "320",
+     "welch/double"
+    ],
+    [
+     "321",
+     "welch/double"
+    ],
+    [
+     "322",
+     "welch/double"
+    ],
+    [
+     "323",
+     "welch/x23-quad"
+    ],
+    [
+     "329",
+     "welch/x29-quad"
+    ],
+    [
+     "402",
+     "welch/attic-quad"
+    ],
+    [
+     "406",
+     "welch/attic-quad"
+    ],
+    [
+     "408",
+     "welch/attic-quad"
+    ],
+    [
+     "410",
+     "welch/attic-quad"
+    ],
+    [
+     "412",
+     "welch/attic-quad"
+    ],
+    [
+     "416",
+     "welch/attic-quad"
+    ],
+    [
+     "418",
+     "welch/attic-quad"
+    ],
+    [
+     "420",
+     "welch/attic-triple"
+    ]
+   ]
+  },
+  "williams": {
+   "id": "williams",
+   "name": "Williams Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "hardwood",
+    "floorColor": "#c1945f",
+    "wall": "#eeebe6",
+    "heat": "radiator",
+    "closets": "built-in",
+    "windows": "tall",
+    "wood": "#a07a52",
+    "trim": "#ffffff"
+   },
+   "finishesConfirmed": true,
+   "rooms": [
+    [
+     "102",
+     "williams/double"
+    ],
+    [
+     "103",
+     "williams/double"
+    ],
+    [
+     "104",
+     "williams/double"
+    ],
+    [
+     "105",
+     "williams/double"
+    ],
+    [
+     "106",
+     "williams/double"
+    ],
+    [
+     "107",
+     "williams/double"
+    ],
+    [
+     "108",
+     "williams/double"
+    ],
+    [
+     "109",
+     "williams/double"
+    ],
+    [
+     "110",
+     "williams/double"
+    ],
+    [
+     "111",
+     "williams/double"
+    ],
+    [
+     "112",
+     "williams/double"
+    ],
+    [
+     "113",
+     "williams/double"
+    ],
+    [
+     "114",
+     "williams/double"
+    ],
+    [
+     "115",
+     "williams/double"
+    ],
+    [
+     "118",
+     "williams/double"
+    ],
+    [
+     "119",
+     "williams/double"
+    ],
+    [
+     "120",
+     "williams/double"
+    ],
+    [
+     "121",
+     "williams/double"
+    ],
+    [
+     "122",
+     "williams/double"
+    ],
+    [
+     "123",
+     "williams/x23-triple"
+    ],
+    [
+     "201",
+     "williams/double"
+    ],
+    [
+     "202",
+     "williams/double"
+    ],
+    [
+     "203",
+     "williams/double"
+    ],
+    [
+     "204",
+     "williams/double"
+    ],
+    [
+     "205",
+     "williams/double"
+    ],
+    [
+     "206",
+     "williams/double"
+    ],
+    [
+     "207",
+     "williams/double"
+    ],
+    [
+     "208",
+     "williams/double"
+    ],
+    [
+     "209",
+     "williams/double"
+    ],
+    [
+     "210",
+     "williams/double"
+    ],
+    [
+     "211",
+     "williams/double"
+    ],
+    [
+     "212",
+     "williams/double"
+    ],
+    [
+     "213",
+     "williams/double"
+    ],
+    [
+     "214",
+     "williams/double"
+    ],
+    [
+     "215",
+     "williams/double"
+    ],
+    [
+     "216",
+     "williams/double"
+    ],
+    [
+     "217",
+     "williams/double"
+    ],
+    [
+     "218",
+     "williams/double"
+    ],
+    [
+     "219",
+     "williams/double"
+    ],
+    [
+     "220",
+     "williams/double"
+    ],
+    [
+     "221",
+     "williams/double"
+    ],
+    [
+     "222",
+     "williams/double"
+    ],
+    [
+     "223",
+     "williams/x23-triple"
+    ],
+    [
+     "229",
+     "williams/x29-triple"
+    ],
+    [
+     "301",
+     "williams/double"
+    ],
+    [
+     "302",
+     "williams/double"
+    ],
+    [
+     "303",
+     "williams/double"
+    ],
+    [
+     "304",
+     "williams/double"
+    ],
+    [
+     "305",
+     "williams/double"
+    ],
+    [
+     "306",
+     "williams/double"
+    ],
+    [
+     "307",
+     "williams/double"
+    ],
+    [
+     "308",
+     "williams/double"
+    ],
+    [
+     "309",
+     "williams/double"
+    ],
+    [
+     "310",
+     "williams/double"
+    ],
+    [
+     "311",
+     "williams/double"
+    ],
+    [
+     "312",
+     "williams/double"
+    ],
+    [
+     "313",
+     "williams/double"
+    ],
+    [
+     "314",
+     "williams/double"
+    ],
+    [
+     "315",
+     "williams/double"
+    ],
+    [
+     "316",
+     "williams/double"
+    ],
+    [
+     "317",
+     "williams/double"
+    ],
+    [
+     "318",
+     "williams/double"
+    ],
+    [
+     "319",
+     "williams/double"
+    ],
+    [
+     "320",
+     "williams/double"
+    ],
+    [
+     "321",
+     "williams/double"
+    ],
+    [
+     "322",
+     "williams/double"
+    ],
+    [
+     "323",
+     "williams/x23-triple"
+    ],
+    [
+     "329",
+     "williams/x29-triple"
+    ],
+    [
+     "402",
+     "williams/attic-quad"
+    ],
+    [
+     "406",
+     "williams/attic-quad"
+    ],
+    [
+     "408",
+     "williams/attic-quad"
+    ],
+    [
+     "410",
+     "williams/attic-quad"
+    ],
+    [
+     "412",
+     "williams/attic-quad"
+    ],
+    [
+     "416",
+     "williams/attic-quad"
+    ],
+    [
+     "418",
+     "williams/attic-quad"
+    ],
+    [
+     "420",
+     "williams/attic-triple"
+    ]
+   ]
+  },
+  "xavier": {
+   "id": "xavier",
+   "name": "Xavier Hall",
+   "campus": "Upper Campus",
+   "style": {
+    "floor": "tile",
+    "floorColor": "#e2dacb",
+    "wall": "#efebe3",
+    "heat": "baseboard",
+    "closets": "built-in",
+    "windows": "wide",
+    "wood": "#b08860",
+    "trim": "#f7f5f0"
+   },
+   "finishesConfirmed": false,
+   "rooms": [
+    [
+     "123",
+     "xavier/double"
+    ],
+    [
+     "125",
+     "xavier/double"
+    ],
+    [
+     "125A",
+     "xavier/triple-open"
+    ],
+    [
+     "125B",
+     "xavier/triple-open"
+    ],
+    [
+     "127",
+     "xavier/double"
+    ],
+    [
+     "129",
+     "xavier/triple-two-rooms"
+    ],
+    [
+     "132",
+     "xavier/double"
+    ],
+    [
+     "134",
+     "xavier/double"
+    ],
+    [
+     "136",
+     "xavier/double"
+    ],
+    [
+     "138",
+     "xavier/double"
+    ],
+    [
+     "140",
+     "xavier/double"
+    ],
+    [
+     "142",
+     "xavier/single"
+    ],
+    [
+     "230",
+     "xavier/single"
+    ],
+    [
+     "234",
+     "xavier/double"
+    ],
+    [
+     "236",
+     "xavier/double"
+    ],
+    [
+     "238",
+     "xavier/double"
+    ],
+    [
+     "239",
+     "xavier/double"
+    ],
+    [
+     "240",
+     "xavier/double"
+    ],
+    [
+     "241",
+     "xavier/double"
+    ],
+    [
+     "242",
+     "xavier/single"
+    ],
+    [
+     "243",
+     "xavier/double"
+    ],
+    [
+     "245",
+     "xavier/double"
+    ],
+    [
+     "247",
+     "xavier/double"
+    ],
+    [
+     "249",
+     "xavier/double"
+    ],
+    [
+     "251",
+     "xavier/double"
+    ],
+    [
+     "253",
+     "xavier/triple-two-rooms"
+    ],
+    [
+     "330",
+     "xavier/single"
+    ],
+    [
+     "334",
+     "xavier/double"
+    ],
+    [
+     "336",
+     "xavier/double"
+    ],
+    [
+     "338",
+     "xavier/double"
+    ],
+    [
+     "339",
+     "xavier/double"
+    ],
+    [
+     "340",
+     "xavier/double"
+    ],
+    [
+     "341",
+     "xavier/double"
+    ],
+    [
+     "342",
+     "xavier/single"
+    ],
+    [
+     "343",
+     "xavier/double"
+    ],
+    [
+     "345",
+     "xavier/double"
+    ],
+    [
+     "347",
+     "xavier/double"
+    ],
+    [
+     "349",
+     "xavier/double"
+    ],
+    [
+     "351",
+     "xavier/double"
+    ],
+    [
+     "353",
+     "xavier/quad"
+    ],
+    [
+     "434",
+     "xavier/attic-quad"
+    ],
+    [
+     "438",
+     "xavier/attic-triple"
+    ],
+    [
+     "440",
+     "xavier/attic-triple"
+    ],
+    [
+     "443",
+     "xavier/attic-quad"
+    ],
+    [
+     "445",
+     "xavier/attic-triple"
+    ],
+    [
+     "453",
+     "xavier/attic-quad"
+    ]
+   ]
+  }
+ },
+ "types": {
+  "cheverus/double": {
+   "id": "cheverus/double",
+   "hall": "cheverus",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "207",
+    "208",
+    "209",
+    "210",
+    "212",
+    "213",
+    "214",
+    "217",
+    "218",
+    "219"
+   ],
+   "size": {
+    "w": 11.6,
+    "d": 16.6
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Cheverus_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "cheverus/quad": {
+   "id": "cheverus/quad",
+   "hall": "cheverus",
+   "label": "Quad (two connected rooms)",
+   "occupancy": 4,
+   "rooms": [
+    "200",
+    "211"
+   ],
+   "size": {
+    "w": 23.2,
+    "d": 16.8
+   },
+   "template": "quad",
+   "source": {
+    "pdf": "Cheverus_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "fenwick/double": {
+   "id": "fenwick/double",
+   "hall": "fenwick",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "222",
+    "301",
+    "302",
+    "303",
+    "304",
+    "305",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322"
+   ],
+   "size": {
+    "w": 11.5,
+    "d": 16
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Fenwick_All_Floors.pdf",
+    "pages": "2-3",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "fitzpatrick/double": {
+   "id": "fitzpatrick/double",
+   "hall": "fitzpatrick",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "201",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "221",
+    "222",
+    "224",
+    "225",
+    "301",
+    "303",
+    "304",
+    "305",
+    "306",
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317"
+   ],
+   "size": {
+    "w": 11.7,
+    "d": 16.3
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Fitzpatrick_All_Floors.pdf",
+    "pages": "2-3",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "fitzpatrick/quad": {
+   "id": "fitzpatrick/quad",
+   "hall": "fitzpatrick",
+   "label": "Quad (two connected rooms)",
+   "occupancy": 4,
+   "rooms": [
+    "200",
+    "300"
+   ],
+   "size": {
+    "w": 23.2,
+    "d": 16.8
+   },
+   "template": "quad",
+   "source": {
+    "pdf": "Fitzpatrick_All_Floors.pdf",
+    "pages": "2-3",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "fitzpatrick/single": {
+   "id": "fitzpatrick/single",
+   "hall": "fitzpatrick",
+   "label": "Single",
+   "occupancy": 1,
+   "rooms": [
+    "223",
+    "323"
+   ],
+   "size": {
+    "w": 8.3,
+    "d": 16.3
+   },
+   "template": "single",
+   "source": {
+    "pdf": "Fitzpatrick_All_Floors.pdf",
+    "pages": "2-3",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "medeiros/bedroom-double": {
+   "id": "medeiros/bedroom-double",
+   "hall": "medeiros",
+   "label": "Bedroom (double)",
+   "occupancy": 2,
+   "rooms": [
+    "A14",
+    "B13",
+    "C13"
+   ],
+   "size": {
+    "w": 11.8,
+    "d": 17.3
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Medeiros_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "roncalli/attic-quad": {
+   "label": "Quad (attic, dormers)",
+   "occupancy": 4,
+   "size": {
+    "w": 25,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 11,
+     "to": 14
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 4.6,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 12.5,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 20.4,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 3.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 17,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 21.8,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 10.8,
+     "x1": 2.2,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 7,
+     "z0": 10.8,
+     "x1": 10.1,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 14.9,
+     "z0": 10.8,
+     "x1": 18,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 22.8,
+     "z0": 10.8,
+     "x1": 25,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 2.2,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 7,
+     "x1": 10.1,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 14.9,
+     "x1": 18,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 22.8,
+     "x1": 25,
+     "z0": 8.3,
+     "z1": 10.8
+    }
+   ],
+   "layouts": "auto",
+   "id": "roncalli/attic-quad",
+   "hall": "roncalli",
+   "extends": "williams/attic-quad",
+   "rooms": [
+    "402",
+    "406",
+    "408",
+    "410",
+    "412",
+    "416",
+    "418"
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "roncalli/attic-triple": {
+   "label": "Triple (attic, dormers)",
+   "occupancy": 3,
+   "size": {
+    "w": 23.9,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 16.5,
+     "to": 19.2
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.65,
+     "width": 3.2
+    },
+    {
+     "wall": "W",
+     "center": 13.9,
+     "width": 2.4
+    },
+    {
+     "wall": "W",
+     "center": 17.8,
+     "width": 2.4
+    },
+    {
+     "wall": "W",
+     "center": 21.7,
+     "width": 2.4
+    }
+   ],
+   "closets": [
+    {
+     "x": 11.5,
+     "z": 0,
+     "w": 3.5,
+     "d": 3.4
+    },
+    {
+     "x": 8.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 20.5,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 10.8,
+     "x1": 3.2,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 8.1,
+     "z0": 10.8,
+     "x1": 11.7,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 3.2,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 8.1,
+     "x1": 11.7,
+     "z0": 8.3,
+     "z1": 10.8
+    }
+   ],
+   "layouts": {
+    "Dormer beds": {
+     "items": [
+      [
+       "bed",
+       "X3.2+",
+       12.6,
+       0,
+       {
+        "h": 1
+       }
+      ],
+      [
+       "bed",
+       "R",
+       12.6,
+       1,
+       {
+        "h": 1
+       }
+      ],
+      [
+       "bed",
+       "L",
+       5.6,
+       2,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "desk",
+       "W",
+       14.2,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       18.4,
+       1
+      ],
+      [
+       "desk",
+       "C",
+       6,
+       2
+      ],
+      [
+       "dresser",
+       "Z10.8-",
+       9.9,
+       0
+      ],
+      [
+       "dresser",
+       "R",
+       6.5,
+       1
+      ],
+      [
+       "dresser",
+       "Z10.8-",
+       1.6,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        12.2,
+        5.8,
+        5,
+        6.6
+       ]
+      ],
+      "fridge": [
+       "R",
+       3
+      ],
+      "seat": [
+       9.4,
+       6.4
+      ],
+      "lamp": [
+       12.4,
+       10.3
+      ],
+      "plant": [
+       7.4,
+       15.4
+      ]
+     }
+    }
+   },
+   "id": "roncalli/attic-triple",
+   "hall": "roncalli",
+   "extends": "williams/attic-triple",
+   "rooms": [
+    "420"
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "roncalli/double": {
+   "id": "roncalli/double",
+   "hall": "roncalli",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "222",
+    "301",
+    "302",
+    "303",
+    "304",
+    "305",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322"
+   ],
+   "size": {
+    "w": 11.6,
+    "d": 15.9
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "roncalli/x23-triple": {
+   "label": "Triple (L-shaped)",
+   "occupancy": 3,
+   "size": {
+    "w": 22.2,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 4.2,
+     "to": 7.2
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.8,
+     "width": 4.4
+    },
+    {
+     "wall": "W",
+     "center": 17.3,
+     "width": 3.2
+    },
+    {
+     "wall": "R",
+     "center": 9.6,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0,
+     "z": 0,
+     "w": 3.5,
+     "d": 2.4
+    },
+    {
+     "x": 7.9,
+     "z": 0,
+     "w": 3.5,
+     "d": 2.4
+    },
+    {
+     "x": 11.7,
+     "z": 0,
+     "w": 3.4,
+     "d": 2.4
+    }
+   ],
+   "partitions": [
+    {
+     "from": [
+      11.5,
+      9
+     ],
+     "to": [
+      11.5,
+      16.1
+     ]
+    },
+    {
+     "from": [
+      11.5,
+      2.4
+     ],
+     "to": [
+      11.5,
+      6.1
+     ]
+    }
+   ],
+   "layouts": {
+    "As drawn": {
+     "items": [
+      [
+       "bed",
+       "L",
+       12.5,
+       0,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "X11.5-",
+       12.5,
+       1,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "R",
+       12.5,
+       2,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "desk",
+       "L",
+       7,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       6,
+       1
+      ],
+      [
+       "desk",
+       "W",
+       16.5,
+       2
+      ],
+      [
+       "dresser",
+       "L",
+       3.85,
+       0
+      ],
+      [
+       "dresser",
+       "X11.5-",
+       4.3,
+       1
+      ],
+      [
+       "dresser",
+       "X11.5+",
+       12.3,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        5.75,
+        11.6,
+        4.2,
+        6
+       ],
+       [
+        16.6,
+        10.6,
+        4.4,
+        5
+       ]
+      ],
+      "fridge": [
+       "X11.5+",
+       4.3
+      ],
+      "seat": [
+       16.4,
+       5
+      ],
+      "lamp": [
+       21.6,
+       15.5
+      ],
+      "plant": [
+       13.1,
+       15.4
+      ]
+     }
+    },
+    "Nook bed under window": {
+     "items": [
+      [
+       "bed",
+       "L",
+       12.5,
+       0,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "X11.5-",
+       12.5,
+       1,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "W",
+       15.05,
+       2,
+       {
+        "h": -1,
+        "noArt": 1
+       }
+      ],
+      [
+       "desk",
+       "L",
+       7,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       6,
+       1
+      ],
+      [
+       "desk",
+       "R",
+       11.1,
+       2
+      ],
+      [
+       "dresser",
+       "L",
+       3.85,
+       0
+      ],
+      [
+       "dresser",
+       "X11.5-",
+       4.3,
+       1
+      ],
+      [
+       "dresser",
+       "R",
+       5.8,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        5.75,
+        11.6,
+        4.2,
+        6
+       ],
+       [
+        16.4,
+        9.4,
+        4.6,
+        4.4
+       ]
+      ],
+      "fridge": [
+       "X11.5+",
+       4.3
+      ],
+      "lamp": [
+       21.6,
+       15.5
+      ],
+      "plant": [
+       19.7,
+       3.1
+      ]
+     }
+    }
+   },
+   "id": "roncalli/x23-triple",
+   "hall": "roncalli",
+   "extends": "williams/x23-triple",
+   "rooms": [
+    "223",
+    "323"
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "3-4",
+    "scale": "1/16 in = 1 ft",
+    "note": "Same layout as Williams x23, mirrored."
+   }
+  },
+  "roncalli/x29-quad": {
+   "label": "Quad (one big room)",
+   "occupancy": 4,
+   "size": {
+    "w": 15,
+    "d": 21.5
+   },
+   "template": "quad-open",
+   "id": "roncalli/x29-quad",
+   "hall": "roncalli",
+   "extends": "welch/x29-quad",
+   "rooms": [
+    "129",
+    "229",
+    "329"
+   ],
+   "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+   },
+   "confirmed": false
+  },
+  "rubenstein/bedroom-large": {
+   "id": "rubenstein/bedroom-large",
+   "hall": "rubenstein",
+   "label": "Apartment bedroom A (double)",
+   "occupancy": 2,
+   "rooms": [
+    "C21A",
+    "C22A",
+    "C23A",
+    "C24A",
+    "C25A",
+    "C26A",
+    "C31A",
+    "C32A",
+    "C33A",
+    "C34A",
+    "C35A",
+    "C36A",
+    "C41A",
+    "C42A",
+    "C43A",
+    "C44A",
+    "C45A",
+    "C46A",
+    "C51A",
+    "C52A",
+    "C53A",
+    "C54A",
+    "C55A",
+    "C56A",
+    "C61A",
+    "C62A",
+    "C63A",
+    "C64A",
+    "C65A",
+    "C66A",
+    "D02A",
+    "D04A",
+    "D06A",
+    "D11A",
+    "D12A",
+    "D13A",
+    "D14A",
+    "D15A",
+    "D16A",
+    "D21A",
+    "D22A",
+    "D23A",
+    "D24A",
+    "D25A",
+    "D26A",
+    "D31A",
+    "D32A",
+    "D33A",
+    "D34A",
+    "D36A",
+    "D41A",
+    "D42A",
+    "D43A",
+    "D44A",
+    "D45A",
+    "D46A",
+    "D51A",
+    "D52A",
+    "D53A",
+    "D54A",
+    "D55A",
+    "D56A",
+    "D61A",
+    "D62A",
+    "D63A",
+    "D64A",
+    "D65A",
+    "D66A"
+   ],
+   "size": {
+    "w": 13.5,
+    "d": 15
+   },
+   "template": "double",
+   "confirmed": false,
+   "source": {
+    "pdf": "Rubenstein_All_Floors.pdf",
+    "pages": "2-7",
+    "scale": "1/16 in = 1 ft",
+    "note": "Apartment bedrooms. Occupancy not confirmed."
+   }
+  },
+  "rubenstein/bedroom": {
+   "id": "rubenstein/bedroom",
+   "hall": "rubenstein",
+   "label": "Apartment bedroom (double)",
+   "occupancy": 2,
+   "rooms": [
+    "C21B",
+    "C21C",
+    "C22B",
+    "C22C",
+    "C22D",
+    "C23B",
+    "C23C",
+    "C24B",
+    "C24C",
+    "C25B",
+    "C25C",
+    "C26B",
+    "C26C",
+    "C31B",
+    "C31C",
+    "C32B",
+    "C32C",
+    "C33B",
+    "C33C",
+    "C34B",
+    "C34C",
+    "C35B",
+    "C35C",
+    "C36B",
+    "C36C",
+    "C41B",
+    "C41C",
+    "C42B",
+    "C42C",
+    "C43B",
+    "C43C",
+    "C44B",
+    "C44C",
+    "C45B",
+    "C45C",
+    "C46B",
+    "C46C",
+    "C51B",
+    "C51C",
+    "C52B",
+    "C52C",
+    "C53B",
+    "C53C",
+    "C54B",
+    "C54C",
+    "C55B",
+    "C55C",
+    "C56B",
+    "C56C",
+    "C61B",
+    "C61C",
+    "C62B",
+    "C62C",
+    "C63B",
+    "C63C",
+    "C64B",
+    "C64C",
+    "C65B",
+    "C65C",
+    "C66B",
+    "C66C",
+    "D02B",
+    "D02C",
+    "D04B",
+    "D04C",
+    "D06B",
+    "D11B",
+    "D11C",
+    "D12B",
+    "D12C",
+    "D13B",
+    "D13C",
+    "D14B",
+    "D14C",
+    "D15B",
+    "D16B",
+    "D21B",
+    "D21C",
+    "D22B",
+    "D22C",
+    "D23B",
+    "D23C",
+    "D24B",
+    "D24C",
+    "D25B",
+    "D31B",
+    "D31C",
+    "D32B",
+    "D32C",
+    "D33B",
+    "D33C",
+    "D34B",
+    "D34C",
+    "D36B",
+    "D41B",
+    "D41C",
+    "D42B",
+    "D42C",
+    "D43B",
+    "D43C",
+    "D44B",
+    "D44C",
+    "D45B",
+    "D46B",
+    "D51B",
+    "D51C",
+    "D52B",
+    "D52C",
+    "D53B",
+    "D53C",
+    "D54B",
+    "D54C",
+    "D55B",
+    "D56B",
+    "D61B",
+    "D61C",
+    "D62B",
+    "D62C",
+    "D63B",
+    "D63C",
+    "D64B",
+    "D64C",
+    "D65B",
+    "D66B"
+   ],
+   "size": {
+    "w": 10.3,
+    "d": 15
+   },
+   "template": "double",
+   "doors": [
+    {
+     "wall": "C",
+     "from": 6.6,
+     "to": 9.6
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.1,
+     "width": 3.6
+    }
+   ],
+   "closets": [
+    {
+     "x": 0.2,
+     "z": 0,
+     "w": 2.8,
+     "d": 2.2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 3.1,
+     "z": 0,
+     "w": 2.8,
+     "d": 2.2,
+     "type": "wardrobe"
+    }
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Rubenstein_All_Floors.pdf",
+    "pages": "2-7",
+    "scale": "1/16 in = 1 ft",
+    "note": "Apartment bedrooms. Occupancy not confirmed."
+   }
+  },
+  "walsh/suite-bedroom": {
+   "id": "walsh/suite-bedroom",
+   "hall": "walsh",
+   "label": "Suite bedroom (double)",
+   "occupancy": 2,
+   "rooms": [
+    "110A",
+    "114A",
+    "114B",
+    "116A",
+    "116B",
+    "117A",
+    "118A",
+    "118B",
+    "120A",
+    "120B",
+    "120C",
+    "120D",
+    "121A",
+    "121B",
+    "121C",
+    "121D",
+    "122A",
+    "122B",
+    "122C",
+    "122D",
+    "123A",
+    "123B",
+    "123C",
+    "123D",
+    "125A",
+    "125B",
+    "125C",
+    "125D",
+    "201A",
+    "201B",
+    "202A",
+    "203A",
+    "203B",
+    "203C",
+    "203D",
+    "204A",
+    "204B",
+    "204C",
+    "204D",
+    "205A",
+    "205B",
+    "205C",
+    "205D",
+    "206A",
+    "206B",
+    "206C",
+    "206D",
+    "207A",
+    "207B",
+    "207C",
+    "207D",
+    "208A",
+    "208B",
+    "209A",
+    "209B",
+    "209C",
+    "209D",
+    "213A",
+    "214A",
+    "214B",
+    "215A",
+    "215B",
+    "216A",
+    "216B",
+    "217A",
+    "217B",
+    "218A",
+    "218B",
+    "220A",
+    "220B",
+    "220C",
+    "220D",
+    "221A",
+    "221B",
+    "221C",
+    "221D",
+    "222A",
+    "222B",
+    "222C",
+    "222D",
+    "223A",
+    "223B",
+    "223C",
+    "223D",
+    "224A",
+    "224B",
+    "224C",
+    "224D",
+    "225A",
+    "225B",
+    "225C",
+    "225D",
+    "300A",
+    "301A",
+    "301B",
+    "302A",
+    "303A",
+    "303B",
+    "303C",
+    "303D",
+    "304A",
+    "304B",
+    "304C",
+    "304D",
+    "305A",
+    "305B",
+    "305C",
+    "305D",
+    "306A",
+    "306B",
+    "306C",
+    "306D",
+    "307A",
+    "307B",
+    "307C",
+    "307D",
+    "308A",
+    "308B",
+    "309A",
+    "309B",
+    "309C",
+    "309D",
+    "313A",
+    "313B",
+    "314A",
+    "314B",
+    "315A",
+    "315B",
+    "316A",
+    "316B",
+    "317A",
+    "317B",
+    "318A",
+    "318B",
+    "320A",
+    "320B",
+    "320C",
+    "320D",
+    "321A",
+    "321B",
+    "321C",
+    "321D",
+    "322A",
+    "322B",
+    "322C",
+    "322D",
+    "323A",
+    "323B",
+    "323C",
+    "323D",
+    "324A",
+    "324B",
+    "324C",
+    "324D",
+    "325A",
+    "325B",
+    "325C",
+    "325D",
+    "401A",
+    "401B",
+    "401C",
+    "401D",
+    "402A",
+    "403A",
+    "403B",
+    "403C",
+    "403D",
+    "404A",
+    "404B",
+    "404C",
+    "404D",
+    "405A",
+    "405B",
+    "405C",
+    "405D",
+    "406A",
+    "406B",
+    "406C",
+    "406D",
+    "407A",
+    "407B",
+    "407C",
+    "407D",
+    "408A",
+    "408B",
+    "409A",
+    "409B",
+    "409C",
+    "409D",
+    "413A",
+    "413B",
+    "414A",
+    "414B",
+    "415A",
+    "415B",
+    "416A",
+    "416B",
+    "417A",
+    "417B",
+    "418A",
+    "418B",
+    "420A",
+    "420B",
+    "420C",
+    "421A",
+    "421B",
+    "421C",
+    "421D",
+    "422A",
+    "422B",
+    "422C",
+    "422D",
+    "423A",
+    "423B",
+    "423C",
+    "423D",
+    "424A",
+    "424B",
+    "424C",
+    "424D",
+    "425A",
+    "425B",
+    "425C",
+    "425D",
+    "501A",
+    "501B",
+    "501C",
+    "501D",
+    "502A",
+    "503A",
+    "503B",
+    "503C",
+    "503D",
+    "504A",
+    "504B",
+    "504C",
+    "504D",
+    "505A",
+    "505B",
+    "505C",
+    "505D",
+    "506A",
+    "506B",
+    "506C",
+    "506D",
+    "507A",
+    "507B",
+    "507C",
+    "507D",
+    "508A",
+    "508B",
+    "509A",
+    "509B",
+    "509C",
+    "509D",
+    "511A",
+    "513A",
+    "513B",
+    "514A",
+    "514B",
+    "515A",
+    "515B",
+    "516A",
+    "516B",
+    "517A",
+    "517B",
+    "518A",
+    "518B",
+    "601A",
+    "601B",
+    "601C",
+    "601D",
+    "602A",
+    "603A",
+    "603B",
+    "603C",
+    "603D",
+    "604A",
+    "604B",
+    "604C",
+    "604D",
+    "605A",
+    "605B",
+    "605C",
+    "605D",
+    "606A",
+    "606B",
+    "606C",
+    "606D",
+    "607A",
+    "607B",
+    "607C",
+    "607D",
+    "608A",
+    "608B",
+    "609A",
+    "609B",
+    "609C",
+    "609D",
+    "610A",
+    "612A",
+    "613A",
+    "613B",
+    "614A",
+    "614B",
+    "615A",
+    "615B",
+    "616A",
+    "616B",
+    "617A",
+    "617B",
+    "618A",
+    "618B",
+    "701A",
+    "701B",
+    "701C",
+    "701D",
+    "702A",
+    "702B",
+    "703A",
+    "703B",
+    "703C",
+    "703D",
+    "704A",
+    "704B",
+    "704C",
+    "704D",
+    "705A",
+    "705B",
+    "705C",
+    "705D",
+    "706A",
+    "706B",
+    "706C",
+    "706D",
+    "707A",
+    "707B",
+    "707C",
+    "707D",
+    "709A",
+    "709B",
+    "709C",
+    "709D",
+    "801A",
+    "801B",
+    "802A",
+    "802B",
+    "803A",
+    "803B",
+    "803C",
+    "803D",
+    "804A",
+    "804B",
+    "804C",
+    "804D",
+    "805A",
+    "805B",
+    "805C",
+    "805D",
+    "806A",
+    "806B",
+    "806C",
+    "806D",
+    "807A",
+    "807B",
+    "807C",
+    "807D",
+    "809A",
+    "809B",
+    "809C",
+    "809D"
+   ],
+   "size": {
+    "w": 9.6,
+    "d": 17.3
+   },
+   "template": "double",
+   "doors": [
+    {
+     "wall": "C",
+     "from": 6.2,
+     "to": 9.2
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 4.8,
+     "width": 3.6
+    }
+   ],
+   "closets": [
+    {
+     "x": 0.2,
+     "z": 0,
+     "w": 2.8,
+     "d": 2.2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 3.1,
+     "z": 0,
+     "w": 2.8,
+     "d": 2.2,
+     "type": "wardrobe"
+    }
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Walsh_All_Floors.pdf",
+    "pages": "2-8",
+    "scale": "1/16 in = 1 ft",
+    "note": "Bedrooms in 4- and 8-person suites. Room list read automatically from the PDF."
+   }
+  },
+  "welch/attic-quad": {
+   "label": "Quad (attic, dormers)",
+   "occupancy": 4,
+   "size": {
+    "w": 25,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 11,
+     "to": 14
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 4.6,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 12.5,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 20.4,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 3.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 17,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 21.8,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 10.8,
+     "x1": 2.2,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 7,
+     "z0": 10.8,
+     "x1": 10.1,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 14.9,
+     "z0": 10.8,
+     "x1": 18,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 22.8,
+     "z0": 10.8,
+     "x1": 25,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 2.2,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 7,
+     "x1": 10.1,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 14.9,
+     "x1": 18,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 22.8,
+     "x1": 25,
+     "z0": 8.3,
+     "z1": 10.8
+    }
+   ],
+   "layouts": "auto",
+   "id": "welch/attic-quad",
+   "hall": "welch",
+   "extends": "williams/attic-quad",
+   "rooms": [
+    "402",
+    "406",
+    "408",
+    "410",
+    "412",
+    "416",
+    "418"
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "welch/attic-triple": {
+   "label": "Triple (attic, dormers)",
+   "occupancy": 3,
+   "size": {
+    "w": 23.9,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 16.5,
+     "to": 19.2
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.65,
+     "width": 3.2
+    },
+    {
+     "wall": "W",
+     "center": 13.9,
+     "width": 2.4
+    },
+    {
+     "wall": "W",
+     "center": 17.8,
+     "width": 2.4
+    },
+    {
+     "wall": "W",
+     "center": 21.7,
+     "width": 2.4
+    }
+   ],
+   "closets": [
+    {
+     "x": 11.5,
+     "z": 0,
+     "w": 3.5,
+     "d": 3.4
+    },
+    {
+     "x": 8.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 20.5,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 10.8,
+     "x1": 3.2,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 8.1,
+     "z0": 10.8,
+     "x1": 11.7,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 3.2,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 8.1,
+     "x1": 11.7,
+     "z0": 8.3,
+     "z1": 10.8
+    }
+   ],
+   "layouts": {
+    "Dormer beds": {
+     "items": [
+      [
+       "bed",
+       "X3.2+",
+       12.6,
+       0,
+       {
+        "h": 1
+       }
+      ],
+      [
+       "bed",
+       "R",
+       12.6,
+       1,
+       {
+        "h": 1
+       }
+      ],
+      [
+       "bed",
+       "L",
+       5.6,
+       2,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "desk",
+       "W",
+       14.2,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       18.4,
+       1
+      ],
+      [
+       "desk",
+       "C",
+       6,
+       2
+      ],
+      [
+       "dresser",
+       "Z10.8-",
+       9.9,
+       0
+      ],
+      [
+       "dresser",
+       "R",
+       6.5,
+       1
+      ],
+      [
+       "dresser",
+       "Z10.8-",
+       1.6,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        12.2,
+        5.8,
+        5,
+        6.6
+       ]
+      ],
+      "fridge": [
+       "R",
+       3
+      ],
+      "seat": [
+       9.4,
+       6.4
+      ],
+      "lamp": [
+       12.4,
+       10.3
+      ],
+      "plant": [
+       7.4,
+       15.4
+      ]
+     }
+    }
+   },
+   "id": "welch/attic-triple",
+   "hall": "welch",
+   "extends": "williams/attic-triple",
+   "rooms": [
+    "420"
+   ],
+   "confirmed": false,
+   "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "welch/double": {
+   "id": "welch/double",
+   "hall": "welch",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "119",
+    "120",
+    "121",
+    "122",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "222",
+    "301",
+    "302",
+    "303",
+    "304",
+    "305",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322"
+   ],
+   "size": {
+    "w": 11.6,
+    "d": 16.4
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "welch/x23-quad": {
+   "id": "welch/x23-quad",
+   "hall": "welch",
+   "label": "Quad (two connected rooms)",
+   "occupancy": 4,
+   "rooms": [
+    "123",
+    "223",
+    "323"
+   ],
+   "size": {
+    "w": 22.5,
+    "d": 16.9
+   },
+   "template": "quad",
+   "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "welch/x29-quad": {
+   "id": "welch/x29-quad",
+   "hall": "welch",
+   "label": "Quad (one big room)",
+   "occupancy": 4,
+   "rooms": [
+    "129",
+    "229",
+    "329"
+   ],
+   "size": {
+    "w": 15,
+    "d": 21.5
+   },
+   "template": "quad-open",
+   "confirmed": false,
+   "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: measured from the overall plan, ±1 ft."
+   }
+  },
+  "williams/attic-quad": {
+   "id": "williams/attic-quad",
+   "hall": "williams",
+   "label": "Quad (attic, dormers)",
+   "occupancy": 4,
+   "rooms": [
+    "402",
+    "406",
+    "408",
+    "410",
+    "412",
+    "416",
+    "418"
+   ],
+   "size": {
+    "w": 25,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 11,
+     "to": 14
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 4.6,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 12.5,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 20.4,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 3.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 17,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 21.8,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 10.8,
+     "x1": 2.2,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 7,
+     "z0": 10.8,
+     "x1": 10.1,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 14.9,
+     "z0": 10.8,
+     "x1": 18,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 22.8,
+     "z0": 10.8,
+     "x1": 25,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 2.2,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 7,
+     "x1": 10.1,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 14.9,
+     "x1": 18,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 22.8,
+     "x1": 25,
+     "z0": 8.3,
+     "z1": 10.8
+    }
+   ],
+   "layouts": "auto",
+   "confirmed": false,
+   "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: dormer positions vary by room."
+   }
+  },
+  "williams/attic-triple": {
+   "id": "williams/attic-triple",
+   "hall": "williams",
+   "label": "Triple (attic, dormers)",
+   "occupancy": 3,
+   "rooms": [
+    "420"
+   ],
+   "size": {
+    "w": 23.9,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 16.5,
+     "to": 19.2
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.65,
+     "width": 3.2
+    },
+    {
+     "wall": "W",
+     "center": 13.9,
+     "width": 2.4
+    },
+    {
+     "wall": "W",
+     "center": 17.8,
+     "width": 2.4
+    },
+    {
+     "wall": "W",
+     "center": 21.7,
+     "width": 2.4
+    }
+   ],
+   "closets": [
+    {
+     "x": 11.5,
+     "z": 0,
+     "w": 3.5,
+     "d": 3.4
+    },
+    {
+     "x": 8.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 20.5,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 10.8,
+     "x1": 3.2,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 8.1,
+     "z0": 10.8,
+     "x1": 11.7,
+     "z1": 16.1,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 3.2,
+     "z0": 8.3,
+     "z1": 10.8
+    },
+    {
+     "x0": 8.1,
+     "x1": 11.7,
+     "z0": 8.3,
+     "z1": 10.8
+    }
+   ],
+   "layouts": {
+    "Dormer beds": {
+     "items": [
+      [
+       "bed",
+       "X3.2+",
+       12.6,
+       0,
+       {
+        "h": 1
+       }
+      ],
+      [
+       "bed",
+       "R",
+       12.6,
+       1,
+       {
+        "h": 1
+       }
+      ],
+      [
+       "bed",
+       "L",
+       5.6,
+       2,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "desk",
+       "W",
+       14.2,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       18.4,
+       1
+      ],
+      [
+       "desk",
+       "C",
+       6,
+       2
+      ],
+      [
+       "dresser",
+       "Z10.8-",
+       9.9,
+       0
+      ],
+      [
+       "dresser",
+       "R",
+       6.5,
+       1
+      ],
+      [
+       "dresser",
+       "Z10.8-",
+       1.6,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        12.2,
+        5.8,
+        5,
+        6.6
+       ]
+      ],
+      "fridge": [
+       "R",
+       3
+      ],
+      "seat": [
+       9.4,
+       6.4
+      ],
+      "lamp": [
+       12.4,
+       10.3
+      ],
+      "plant": [
+       7.4,
+       15.4
+      ]
+     }
+    }
+   },
+   "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "5",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "williams/double": {
+   "id": "williams/double",
+   "hall": "williams",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "222",
+    "301",
+    "302",
+    "303",
+    "304",
+    "305",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322"
+   ],
+   "size": {
+    "w": 11.6,
+    "d": 16.4
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "williams/x23-triple": {
+   "id": "williams/x23-triple",
+   "hall": "williams",
+   "label": "Triple (L-shaped)",
+   "occupancy": 3,
+   "rooms": [
+    "123",
+    "223",
+    "323"
+   ],
+   "size": {
+    "w": 22.2,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 4.2,
+     "to": 7.2
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.8,
+     "width": 4.4
+    },
+    {
+     "wall": "W",
+     "center": 17.3,
+     "width": 3.2
+    },
+    {
+     "wall": "R",
+     "center": 9.6,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0,
+     "z": 0,
+     "w": 3.5,
+     "d": 2.4
+    },
+    {
+     "x": 7.9,
+     "z": 0,
+     "w": 3.5,
+     "d": 2.4
+    },
+    {
+     "x": 11.7,
+     "z": 0,
+     "w": 3.4,
+     "d": 2.4
+    }
+   ],
+   "partitions": [
+    {
+     "from": [
+      11.5,
+      9
+     ],
+     "to": [
+      11.5,
+      16.1
+     ]
+    },
+    {
+     "from": [
+      11.5,
+      2.4
+     ],
+     "to": [
+      11.5,
+      6.1
+     ]
+    }
+   ],
+   "layouts": {
+    "As drawn": {
+     "items": [
+      [
+       "bed",
+       "L",
+       12.5,
+       0,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "X11.5-",
+       12.5,
+       1,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "R",
+       12.5,
+       2,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "desk",
+       "L",
+       7,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       6,
+       1
+      ],
+      [
+       "desk",
+       "W",
+       16.5,
+       2
+      ],
+      [
+       "dresser",
+       "L",
+       3.85,
+       0
+      ],
+      [
+       "dresser",
+       "X11.5-",
+       4.3,
+       1
+      ],
+      [
+       "dresser",
+       "X11.5+",
+       12.3,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        5.75,
+        11.6,
+        4.2,
+        6
+       ],
+       [
+        16.6,
+        10.6,
+        4.4,
+        5
+       ]
+      ],
+      "fridge": [
+       "X11.5+",
+       4.3
+      ],
+      "seat": [
+       16.4,
+       5
+      ],
+      "lamp": [
+       21.6,
+       15.5
+      ],
+      "plant": [
+       13.1,
+       15.4
+      ]
+     }
+    },
+    "Nook bed under window": {
+     "items": [
+      [
+       "bed",
+       "L",
+       12.5,
+       0,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "X11.5-",
+       12.5,
+       1,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "W",
+       15.05,
+       2,
+       {
+        "h": -1,
+        "noArt": 1
+       }
+      ],
+      [
+       "desk",
+       "L",
+       7,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       6,
+       1
+      ],
+      [
+       "desk",
+       "R",
+       11.1,
+       2
+      ],
+      [
+       "dresser",
+       "L",
+       3.85,
+       0
+      ],
+      [
+       "dresser",
+       "X11.5-",
+       4.3,
+       1
+      ],
+      [
+       "dresser",
+       "R",
+       5.8,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        5.75,
+        11.6,
+        4.2,
+        6
+       ],
+       [
+        16.4,
+        9.4,
+        4.6,
+        4.4
+       ]
+      ],
+      "fridge": [
+       "X11.5+",
+       4.3
+      ],
+      "lamp": [
+       21.6,
+       15.5
+      ],
+      "plant": [
+       19.7,
+       3.1
+      ]
+     }
+    }
+   },
+   "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "williams/x29-triple": {
+   "id": "williams/x29-triple",
+   "hall": "williams",
+   "label": "Triple (two rooms)",
+   "occupancy": 3,
+   "rooms": [
+    "229",
+    "329"
+   ],
+   "size": {
+    "w": 23.1,
+    "d": 16.1
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 2,
+     "to": 4.8
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 3,
+     "width": 3.6
+    },
+    {
+     "wall": "W",
+     "center": 8.6,
+     "width": 3.6
+    },
+    {
+     "wall": "W",
+     "center": 18.3,
+     "width": 3.2
+    },
+    {
+     "wall": "R",
+     "center": 11.4,
+     "width": 2.6
+    }
+   ],
+   "closets": [
+    {
+     "x": 6.6,
+     "z": 0,
+     "w": 3.4,
+     "d": 2.4
+    },
+    {
+     "x": 12.6,
+     "z": 6.7,
+     "w": 3.4,
+     "d": 2.2
+    },
+    {
+     "x": 17.2,
+     "z": 6.7,
+     "w": 3.4,
+     "d": 2.2
+    }
+   ],
+   "partitions": [
+    {
+     "from": [
+      11.7,
+      9
+     ],
+     "to": [
+      11.7,
+      16.1
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 11.7,
+     "z0": 0,
+     "x1": 23.1,
+     "z1": 6.7,
+     "height": 8.5,
+     "why": "closets and bathroom behind the single"
+    }
+   ],
+   "layouts": {
+    "As drawn": {
+     "items": [
+      [
+       "bed",
+       "L",
+       12.5,
+       0,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "X11.7-",
+       12.5,
+       1,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "bed",
+       "R",
+       12.6,
+       2,
+       {
+        "h": -1
+       }
+      ],
+      [
+       "desk",
+       "L",
+       6.5,
+       0
+      ],
+      [
+       "desk",
+       "W",
+       5.85,
+       1
+      ],
+      [
+       "desk",
+       "X11.7+",
+       13.9,
+       2
+      ],
+      [
+       "dresser",
+       "L",
+       3.05,
+       0
+      ],
+      [
+       "dresser",
+       "X11.7-",
+       4,
+       1
+      ],
+      [
+       "dresser",
+       "X11.7+",
+       10.4,
+       2
+      ]
+     ],
+     "spots": {
+      "rug": [
+       [
+        5.85,
+        11.2,
+        4.4,
+        6
+       ],
+       [
+        16.6,
+        12,
+        4.6,
+        5
+       ]
+      ],
+      "fridge": [
+       "W",
+       16.2
+      ],
+      "seat": [
+       5.85,
+       4.6
+      ],
+      "lamp": [
+       18.6,
+       15.5
+      ],
+      "plant": [
+       14.4,
+       15.4
+      ]
+     }
+    }
+   },
+   "source": {
+    "pdf": "Williams_All_Floors.pdf",
+    "pages": "3-4",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "xavier/attic-quad": {
+   "id": "xavier/attic-quad",
+   "hall": "xavier",
+   "label": "Quad (attic, dormers)",
+   "occupancy": 4,
+   "rooms": [
+    "434",
+    "443",
+    "453"
+   ],
+   "size": {
+    "w": 33,
+    "d": 15.2
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 3.6,
+     "to": 6.6
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 5.5,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 16.5,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 27.5,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 29.8,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 26.7,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 23.6,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 11.2,
+     "x1": 3,
+     "z1": 15.2,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 8,
+     "z0": 11.2,
+     "x1": 14,
+     "z1": 15.2,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 19,
+     "z0": 11.2,
+     "x1": 25,
+     "z1": 15.2,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 30,
+     "z0": 11.2,
+     "x1": 33,
+     "z1": 15.2,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 3,
+     "z0": 8.7,
+     "z1": 11.2
+    },
+    {
+     "x0": 8,
+     "x1": 14,
+     "z0": 8.7,
+     "z1": 11.2
+    },
+    {
+     "x0": 19,
+     "x1": 25,
+     "z0": 8.7,
+     "z1": 11.2
+    },
+    {
+     "x0": 30,
+     "x1": 33,
+     "z0": 8.7,
+     "z1": 11.2
+    }
+   ],
+   "layouts": "auto",
+   "confirmed": false,
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: dormers vary by room."
+   }
+  },
+  "xavier/attic-triple": {
+   "id": "xavier/attic-triple",
+   "hall": "xavier",
+   "label": "Triple (attic, dormers)",
+   "occupancy": 3,
+   "rooms": [
+    "438",
+    "440",
+    "445"
+   ],
+   "size": {
+    "w": 22,
+    "d": 15.5
+   },
+   "doors": [
+    {
+     "wall": "C",
+     "from": 3.6,
+     "to": 6.6
+    }
+   ],
+   "windows": [
+    {
+     "wall": "W",
+     "center": 6,
+     "width": 3
+    },
+    {
+     "wall": "W",
+     "center": 16,
+     "width": 3
+    }
+   ],
+   "closets": [
+    {
+     "x": 0.2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 18.8,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    },
+    {
+     "x": 15.700000000000001,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "type": "wardrobe"
+    }
+   ],
+   "blocks": [
+    {
+     "x0": 0,
+     "z0": 11.5,
+     "x1": 3.5,
+     "z1": 15.5,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 8.5,
+     "z0": 11.5,
+     "x1": 13.5,
+     "z1": 15.5,
+     "height": 5,
+     "why": "attic knee wall"
+    },
+    {
+     "x0": 18.5,
+     "z0": 11.5,
+     "x1": 22,
+     "z1": 15.5,
+     "height": 5,
+     "why": "attic knee wall"
+    }
+   ],
+   "slopes": [
+    {
+     "x0": 0,
+     "x1": 3.5,
+     "z0": 9,
+     "z1": 11.5
+    },
+    {
+     "x0": 8.5,
+     "x1": 13.5,
+     "z0": 9,
+     "z1": 11.5
+    },
+    {
+     "x0": 18.5,
+     "x1": 22,
+     "z0": 9,
+     "z1": 11.5
+    }
+   ],
+   "layouts": "auto",
+   "confirmed": false,
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "2",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: dormers vary by room."
+   }
+  },
+  "xavier/double": {
+   "id": "xavier/double",
+   "hall": "xavier",
+   "label": "Double",
+   "occupancy": 2,
+   "rooms": [
+    "123",
+    "125",
+    "127",
+    "132",
+    "134",
+    "136",
+    "138",
+    "140",
+    "234",
+    "236",
+    "238",
+    "240",
+    "239",
+    "241",
+    "243",
+    "245",
+    "247",
+    "249",
+    "251",
+    "334",
+    "336",
+    "338",
+    "340",
+    "339",
+    "341",
+    "343",
+    "345",
+    "347",
+    "349",
+    "351"
+   ],
+   "size": {
+    "w": 11.6,
+    "d": 16.2
+   },
+   "template": "double",
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "xavier/quad": {
+   "id": "xavier/quad",
+   "hall": "xavier",
+   "label": "Quad (two connected rooms)",
+   "occupancy": 4,
+   "rooms": [
+    "353"
+   ],
+   "size": {
+    "w": 20,
+    "d": 16.2
+   },
+   "template": "quad",
+   "confirmed": false,
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "xavier/single": {
+   "id": "xavier/single",
+   "hall": "xavier",
+   "label": "Single",
+   "occupancy": 1,
+   "rooms": [
+    "142",
+    "242",
+    "342",
+    "230",
+    "330"
+   ],
+   "size": {
+    "w": 8.4,
+    "d": 16.2
+   },
+   "template": "single",
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "xavier/triple-open": {
+   "id": "xavier/triple-open",
+   "hall": "xavier",
+   "label": "Triple",
+   "occupancy": 3,
+   "rooms": [
+    "125A",
+    "125B"
+   ],
+   "size": {
+    "w": 18,
+    "d": 16.2
+   },
+   "template": "triple-open",
+   "confirmed": false,
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+   }
+  },
+  "xavier/triple-two-rooms": {
+   "id": "xavier/triple-two-rooms",
+   "hall": "xavier",
+   "label": "Triple (two connected rooms)",
+   "occupancy": 3,
+   "rooms": [
+    "129",
+    "253"
+   ],
+   "size": {
+    "w": 20,
+    "d": 16.2
+   },
+   "template": "triple-two-rooms",
+   "confirmed": false,
+   "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+   }
+  }
+ }
+}

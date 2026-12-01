@@ -1,0 +1,21 @@
+{
+  "id": "xavier/triple-two-rooms",
+  "hall": "xavier",
+  "label": "Triple (two connected rooms)",
+  "occupancy": 3,
+  "rooms": [
+    "129",
+    "253"
+  ],
+  "size": {
+    "w": 20,
+    "d": 16.2
+  },
+  "template": "triple-two-rooms",
+  "confirmed": false,
+  "source": {
+    "pdf": "Xavier_All_Floors.pdf",
+    "pages": "1",
+    "scale": "1/16 in = 1 ft"
+  }
+}

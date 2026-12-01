@@ -1,0 +1,15 @@
+{
+  "id": "roncalli/x29-quad",
+  "hall": "roncalli",
+  "extends": "welch/x29-quad",
+  "rooms": [
+    "129",
+    "229",
+    "329"
+  ],
+  "source": {
+    "pdf": "Roncalli_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft"
+  }
+}

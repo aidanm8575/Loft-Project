@@ -1,0 +1,23 @@
+{
+  "id": "welch/x29-quad",
+  "hall": "welch",
+  "label": "Quad (one big room)",
+  "occupancy": 4,
+  "rooms": [
+    "129",
+    "229",
+    "329"
+  ],
+  "size": {
+    "w": 15,
+    "d": 21.5
+  },
+  "template": "quad-open",
+  "confirmed": false,
+  "source": {
+    "pdf": "Welch_All_Floors.pdf",
+    "pages": "2-4",
+    "scale": "1/16 in = 1 ft",
+    "note": "Approximate: measured from the overall plan, \u00b11 ft."
+  }
+}
