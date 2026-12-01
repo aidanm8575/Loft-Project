@@ -58,22 +58,33 @@ export const TEMPLATES: Record<string, (w: number, d: number) => { geometry: Par
       "Bed under the window": { items: [["bed", "W", 3.55, 0, { h: -1, noArt: 1 }], ["desk", "R", d - 6, 0], ["dresser", "L", 3.85, 0]], spots: { rug: [[3.6, d - 6.4, 4, 4.4]], fridge: ["L", 7.1], lamp: [w - 0.6, d - 0.6], plant: [w - 0.7, d - 2.1] } },
     },
   }),
-  /** Two connected rooms, two people in each. */
+  /** Two connected rooms, two people in each. The opening between them stays clear:
+   *  inner dressers turn sideways at the head of the inner beds instead of sitting on the partition. */
   quad: (w, d) => {
-    const bw = w / 2, layouts: Record<string, Layout> = {};
-    for (const a of ["p", "l", "b"] as const) {
-      const A = doubleLayout(0, bw, d, a, 0, 1), B = doubleLayout(bw, bw, d, a, 2, 3);
-      layouts[ARR[a]] = { items: [...A.items, ...B.items], spots: { ...A.spots, rug: [...A.spots.rug, ...B.spots.rug] } };
-    }
+    const bw = w / 2, op = [2.5, 5.3], headZ = d - 5.6 - 3.45;
+    const bay = (x0: number, inner: "L" | "R", r0: number, r1: number): Layout => {
+      const L = "X" + x0 + "+", R = "X" + (x0 + bw) + "-", Wl = "Z" + d + "-", cx = x0 + bw / 2;
+      const innerX = inner === "R" ? x0 + bw - 1.3 : x0 + 1.3, outer = inner === "R" ? L : R;
+      const rIn = inner === "R" ? r1 : r0, rOut = inner === "R" ? r0 : r1;
+      return {
+        items: [["bed", L, d - 5.6, r0, { h: -1 }], ["bed", R, d - 5.6, r1, { h: -1 }], ["desk", Wl, x0 + 1.85, r0], ["desk", Wl, x0 + bw - 1.85, r1],
+          ["dresser", outer, 3.85, rOut], ["dresser", [innerX, headZ - 0.95, Math.PI], 0, rIn]],
+        spots: { rug: [[cx, d - 5.6, Math.min(bw - 5.4, 5), 6]], fridge: [Wl, cx], plant: [cx, d - 0.8] },
+      };
+    };
+    const A = bay(0, "R", 0, 1), B = bay(bw, "L", 2, 3);
     return { geometry: { n: 4, closets: [[0, 0, 3.5, 2.4], [bw - 3.5, 0, 3.4, 2.4], [bw + 0.1, 0, 3.4, 2.4], [w - 3.5, 0, 3.5, 2.4]], doors: [[bw / 2 - 1.5, bw / 2 + 1.5], [bw + bw / 2 - 1.5, bw + bw / 2 + 1.5]],
-      windows: [{ wall: "W", c: bw / 2, w: 4.6 }, { wall: "W", c: bw + bw / 2, w: 4.6 }], parts: [[bw, 3.4, bw, d]] }, layouts };
+      windows: [{ wall: "W", c: bw / 2, w: 4.6 }, { wall: "W", c: bw + bw / 2, w: 4.6 }], parts: [[bw, 0, bw, op[0]], [bw, op[1], bw, d]] },
+      layouts: { "Side by side": { items: [...A.items, ...B.items], spots: { rug: [...A.spots.rug, ...B.spots.rug], fridge: A.spots.fridge, plant: B.spots.plant, lamp: [w - 0.6, 3.0] } } } };
   },
-  /** Two connected rooms: a double and a single. */
+  /** Two connected rooms: a double and a single, with a clear opening between them. */
   "triple-two-rooms": (w, d) => {
-    const w0 = Math.min(11.7, w * 0.58), A = doubleLayout(0, w0, d, "p", 0, 1), X = `X${w0}+`;
+    const w0 = Math.min(11.7, w * 0.58), headZ = d - 5.6 - 3.45, L = "X0+", Rw = `X${w0}-`, Wl = "Z" + d + "-";
     return {
-      geometry: { n: 3, closets: [[0, 0, 3.5, 2.4], [w0 - 3.5, 0, 3.4, 2.4], [w - 3.5, 0, 3.5, 2.4]], doors: [[w0 / 2 - 1.5, w0 / 2 + 1.5]], windows: [{ wall: "W", c: w0 / 2, w: 4.6 }, { wall: "W", c: w0 + (w - w0) / 2, w: 3.6 }], parts: [[w0, 3.4, w0, d]] },
-      layouts: { "As drawn": { items: [...A.items, ["bed", "R", d - 5.6, 2, { h: -1 }], ["desk", "W", w0 + 1.95, 2], ["dresser", X, 4.4, 2]], spots: { ...A.spots, rug: [...A.spots.rug, [w0 + (w - w0) / 2 - 0.6, d - 6.4, Math.max(3, w - w0 - 4.8), 5]] } } },
+      geometry: { n: 3, closets: [[0, 0, 3.5, 2.4], [w0 - 3.5, 0, 3.4, 2.4], [w - 3.5, 0, 3.5, 2.4]], doors: [[w0 / 2 - 1.5, w0 / 2 + 1.5]], windows: [{ wall: "W", c: w0 / 2, w: 4.6 }, { wall: "W", c: w0 + (w - w0) / 2, w: 3.6 }], parts: [[w0, 0, w0, 2.5], [w0, 5.3, w0, d]] },
+      layouts: { "As drawn": { items: [["bed", L, d - 5.6, 0, { h: -1 }], ["bed", Rw, d - 5.6, 1, { h: -1 }], ["desk", Wl, 1.85, 0], ["desk", Wl, w0 - 1.85, 1], ["dresser", L, 3.85, 0], ["dresser", [w0 - 1.3, headZ - 0.95, Math.PI], 0, 1],
+        ["bed", "R", d - 5.6, 2, { h: -1 }], ["desk", "W", w0 + 1.95, 2], ["dresser", "R", 3.85, 2]],
+        spots: { rug: [[w0 / 2, d - 5.6, Math.min(w0 - 5.4, 5), 6], [w0 + (w - w0) / 2 - 0.6, d - 6.4, Math.max(3, w - w0 - 4.8), 5]], fridge: [Wl, w0 / 2] } } },
     };
   },
   /** One open room for three. */

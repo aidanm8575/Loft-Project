@@ -34,19 +34,20 @@ const fpOf=(p,L,Dp)=>p.ax==="z"?[p.x-Dp/2,p.z-L/2,p.x+Dp/2,p.z+L/2]:[p.x-L/2,p.z
 /** Footprints of the BC furniture for the 2D plan and the open-floor stat. */
 export function footprints(d){W=d.rt.w;D=d.rt.d;return d.lay.items.map(([type,wall,s])=>{const [L,Dp]=DIM[type];return [type,fpOf(pose(wall,s,Dp),L,Dp)]})}
 
-export function planSvg(d){d.fps=d.fps||footprints(d);MIR=d.mirror?-1:1;const rt=d.rt,s=Math.min(250/rt.w,260/rt.d,15),w=rt.w*s,h=rt.d*s,ox=30,oy=12,X=v=>ox+(MIR<0?rt.w-v:v)*s,Y=v=>oy+v*s;
-  const rect=(x0,z0,x1,z1,a)=>{const xa=Math.min(X(x0),X(x1));return `<rect x="${xa}" y="${Y(z0)}" width="${Math.abs(X(x1)-X(x0))}" height="${(z1-z0)*s}" ${a}/>`};
-  let g=`<svg viewBox="0 0 ${w+50} ${h+40}" role="img" aria-label="Floor plan ${ft(rt.w)} by ${ft(rt.d)}">`;
+/** 2D plan, drawn as if standing in the doorway: corridor/door wall at the bottom, windows at the top. */
+export function planSvg(d){d.fps=d.fps||footprints(d);const mir=!!d.mirror,rt=d.rt,s=Math.min(250/rt.w,260/rt.d,15),w=rt.w*s,h=rt.d*s,ox=30,oy=12,X=v=>ox+(mir?rt.w-v:v)*s,Y=v=>oy+(rt.d-v)*s;
+  const rect=(x0,z0,x1,z1,a)=>{const xa=Math.min(X(x0),X(x1));return `<rect x="${xa}" y="${Y(Math.max(z0,z1))}" width="${Math.abs(X(x1)-X(x0))}" height="${Math.abs(z1-z0)*s}" ${a}/>`};
+  let g=`<svg viewBox="0 0 ${w+50} ${h+44}" role="img" aria-label="Floor plan ${ft(rt.w)} by ${ft(rt.d)}, door at the bottom, windows at the top">`;
   for(const [x0,z0,x1,z1] of rt.blocks)g+=rect(x0,z0,x1,z1,`fill="var(--line)"`);
   for(const [x0,x1,z0,z1] of rt.slopes)g+=rect(x0,z0,x1,z1,`fill="var(--line)" opacity=".5"`);
   for(const f of d.fps)g+=rect(f[1][0],f[1][1],f[1][2],f[1][3],`fill="${f[0]==="bed"?"var(--maroon)":"var(--mute)"}" opacity="${f[0]==="bed"?.28:.18}" rx="2"`);
   g+=`<rect x="${ox}" y="${oy}" width="${w}" height="${h}" fill="none" stroke="currentColor" stroke-width="3"/>`;
   for(const [x0,z0,x1,z1] of rt.parts)g+=`<line x1="${X(x0)}" y1="${Y(z0)}" x2="${X(x1)}" y2="${Y(z1)}" stroke="currentColor" stroke-width="2.5"/>`;
   for(const [x,z,cw,cd] of rt.closets)g+=rect(x,z,x+cw,z+cd,`fill="var(--goldbg)" stroke="var(--gold)"`);
-  for(const [a,b] of rt.doors){const xa=Math.min(X(a),X(b)),r=(b-a)*s;g+=`<rect x="${xa}" y="${oy-2}" width="${r}" height="5" fill="var(--panel)"/><path d="M${xa} ${oy} a${r} ${r} 0 0 1 ${r} ${r}" fill="none" stroke="var(--mute)"/>`}
-  for(const wn of rt.windows){if(wn.wall==="W")g+=`<rect x="${Math.min(X(wn.c-wn.w/2),X(wn.c+wn.w/2))}" y="${oy+h-2.5}" width="${wn.w*s}" height="5" fill="#7fb3d9"/>`;
-    else{const xr=(wn.wall==="R")===(MIR>0)?ox+w-2.5:ox-2.5;g+=`<rect x="${xr}" y="${Y(wn.c-wn.w/2)}" width="5" height="${wn.w*s}" fill="#7fb3d9"/>`}}
-  g+=`<text x="${ox+w/2}" y="${oy+h+26}" text-anchor="middle">${ft(rt.w)} along the hall</text><text transform="translate(${ox-12} ${oy+h/2}) rotate(-90)" text-anchor="middle">${ft(rt.d)} to window</text></svg>`;
+  for(const [a,b] of rt.doors){const xa=Math.min(X(a),X(b)),r=(b-a)*s,yb=oy+h;g+=`<rect x="${xa}" y="${yb-2.5}" width="${r}" height="5" fill="var(--panel)"/><path d="M${xa} ${yb} a${r} ${r} 0 0 0 ${r} ${-r}" fill="none" stroke="var(--mute)"/>`}
+  for(const wn of rt.windows){if(wn.wall==="W")g+=`<rect x="${Math.min(X(wn.c-wn.w/2),X(wn.c+wn.w/2))}" y="${oy-2.5}" width="${wn.w*s}" height="5" fill="#7fb3d9"/>`;
+    else{const right=(wn.wall==="R")!==mir,xr=right?ox+w-2.5:ox-2.5;g+=`<rect x="${xr}" y="${Y(wn.c+wn.w/2)}" width="5" height="${wn.w*s}" fill="#7fb3d9"/>`}}
+  g+=`<text x="${ox+w/2}" y="${oy+h+30}" text-anchor="middle">${ft(rt.w)} wide · door side</text><text transform="translate(${ox-12} ${oy+h/2}) rotate(-90)" text-anchor="middle">${ft(rt.d)} deep</text></svg>`;
   return g}
 
 
@@ -180,7 +181,8 @@ const local=(obj,x,y,z)=>{obj.updateWorldMatrix(true,false);return obj.localToWo
 function build(d,hall){
   scene.remove(room);room=new THREE.Group();scene.add(room);groups={};walls={};winParts={C:[],W:[],L:[],R:[]};FP=[];
   const rt=d.rt,hp=HP[hall]||HP.williams,pal=d.pal,has=id=>d.ids.includes(id),slot=t=>d.ids.find(x=>CAT[x].slot===t);
-  W=rt.w;D=rt.d;MIR=d.mirror?-1:1;const H=8.5,TH=.35;
+  W=rt.w;D=rt.d;MIR=d.mirror?1:-1; // -1 keeps x=0 on your left when facing the window
+  const H=8.5,TH=.35;
   // floor
   const fp0=hp.floor==="oak"?oakFloor(hp.fc,TEX()):hp.floor==="tile"?vctFloor(hp.fc,TEX()):carpetFloor(hp.fc,512),tile=hp.floor==="tile"?2:3,ftx=repeat(fp0,W/tile,D/tile);
   const fm=new THREE.MeshStandardMaterial({...ftx,normalScale:new THREE.Vector2(.6,.6),envMapIntensity:hp.floor==="carpet"?.2:.8});
@@ -224,8 +226,8 @@ function build(d,hall){
     const gl=new THREE.MeshPhysicalMaterial({color:"#ffffff",roughness:.02,metalness:0,transparent:true,opacity:.12,envMapIntensity:1.2});
     bx(g,ww,wh,.03,gl,0,sill,-.05);bx(g,ww+.4,.22,.55,hp.trim,0,sill-.2,.25);
     // bright daylight beyond the glass (sky, distant trees)
-    const sky=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,wh+5),new THREE.MeshBasicMaterial({color:"#eaf3fb",toneMapped:false}));sky.position.set(0,sill+wh/2,-3);g.add(sky);
-    const trees=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,2.2),new THREE.MeshBasicMaterial({color:"#9fb59a",toneMapped:false}));trees.position.set(0,sill+.6,-2.9);g.add(trees);
+    const sky=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,wh+5),new THREE.MeshBasicMaterial({color:"#eaf3fb",toneMapped:false}));sky.position.set(0,sill+wh/2,-3);sky.userData.sky=1;g.add(sky);
+    const trees=new THREE.Mesh(new THREE.PlaneGeometry(ww+6,2.2),new THREE.MeshBasicMaterial({color:"#9fb59a",toneMapped:false}));trees.position.set(0,sill+.6,-2.9);trees.userData.sky=1;g.add(trees);
     // soft skylight pouring in through the opening
     const sl=new THREE.RectAreaLight(0xe8f1ff,Q==="low"?3:4.2,ww,wh);sl.position.set(0,sill+wh/2,.1);sl.lookAt(0,sill+wh/2,5);g.add(sl);skyLights.push(sl);
     for(const yy of [sill-.05,sill+wh-.1])bx(g,ww+.3,.15,.12,hp.trim,0,yy,.05);for(const xx of [-ww/2-.08,ww/2+.08])bx(g,.16,wh+.1,.12,hp.trim,xx,sill,.05);
@@ -235,6 +237,10 @@ function build(d,hall){
     if(wn.wall==="W"){g.position.set(wn.c,0,D);g.rotation.y=Math.PI}else if(wn.wall==="R"){g.position.set(W,0,wn.c);g.rotation.y=-Math.PI/2}else{g.position.set(0,0,wn.c);g.rotation.y=Math.PI/2}
     winParts[wn.wall].push(g);g.userData.keep=[sky,trees];
     const fpw=wn.wall==="W"?[wn.c-ww/2,D-.8,wn.c+ww/2,D]:wn.wall==="R"?[W-.8,wn.c-ww/2,W,wn.c+ww/2]:[0,wn.c-ww/2,.8,wn.c+ww/2];if(hp.heat==="rad")FP.push(fpw)}
+  // built-ins listed in the floor plan (bathroom doors, shelves, sinks…)
+  for(const bi of rt.builtIns||[]){const g=new THREE.Group();room.add(g);
+    if(/door/.test(bi.kind)){bx(g,bi.w+.4,7.3,.06,hp.trim,bi.x+bi.w/2,0,bi.z+bi.d);bx(g,bi.w,7,.08,WM(shade(hp.wood,-.1)),bi.x+bi.w/2,0,bi.z+bi.d+.04);cy(g,.06,.06,.2,"#c9b27c",bi.x+.35,3.3,bi.z+bi.d+.15,{metalness:.8,roughness:.25}).rotation.x=Math.PI/2}
+    else bx(g,bi.w,bi.h,bi.d,WM(hp.wood),bi.x+bi.w/2,0,bi.z+bi.d/2)}
   // residents' BC furniture + personal items
   const deskOf={},bedOf={};
   for(const [type,wall,s,r,o={}] of d.lay.items){const [L,Dp]=DIM[type],p=pose(wall,s,Dp);
@@ -314,14 +320,25 @@ function build(d,hall){
   const sunP=room.localToWorld(new THREE.Vector3(W*.3,13,D+14)),sunT=room.localToWorld(new THREE.Vector3(W*.55,0,D*.45));sun.position.copy(sunP);sun.target.position.copy(sunT);
   const ext=Math.max(W,D)*.95;Object.assign(sun.shadow.camera,{left:-ext,right:ext,top:ext,bottom:-ext,near:1,far:80});sun.shadow.camera.updateProjectionMatrix();
   bulb.position.copy(room.localToWorld(new THREE.Vector3(W/2,H-.6,D/2)));
-  setView(curView);
+  setView(curView,true);
 }
 
 /* camera orbit */
 let th=2.45,ph=.9,rad=30,curView="eye",yaw=0,pitch=-.08;const tgt=new THREE.Vector3(0,2,0);
-function setView(v){curView=v;const m=Math.max(W,D);
-  if(v==="corner"){th=2.35;ph=.88;rad=m*1.75}else if(v==="top"){th=Math.PI;ph=.06;rad=m*2.1}else if(v==="eye"){yaw=0;pitch=-.1}else{th=0;ph=1.05;rad=m*1.55}
-  draw()}
+let anim=0;
+/** Face the middle of the room from the doorway. */
+function eyeYaw(){const door=(roomRef.doors&&roomRef.doors[0])||[W/2-1.5,W/2+1.5],px=(door[0]+door[1])/2;
+  // aim at the middle of the room the door opens into (stop at the first inside wall on either side)
+  const xs=(roomRef.parts||[]).filter(p=>p[0]===p[2]&&p[3]-p[1]>D*.4).map(p=>p[0]);const right=Math.min(W,...xs.filter(x=>x>px)),left=Math.max(0,...xs.filter(x=>x<px));
+  return Math.atan2((left+right)/2-px,D*.7-1.1)}
+/** Glide the camera to a preset view (eases over ~0.6 s; instant when switching in/out of walk-in or with reduced motion). */
+function setView(v,instant){const m=Math.max(W,D),from={th,ph,rad,yaw,pitch},to={...from};
+  if(v==="corner")Object.assign(to,{th:2.35,ph:.88,rad:m*1.75});else if(v==="top")Object.assign(to,{th:.001,ph:.06,rad:m*2.1});else if(v==="eye")Object.assign(to,{yaw:eyeYaw(),pitch:-.1});else Object.assign(to,{th:0,ph:1.05,rad:m*1.55});
+  const jump=instant||(v==="eye")!==(curView==="eye")||matchMedia("(prefers-reduced-motion: reduce)").matches;curView=v;cancelAnimationFrame(anim);
+  if(jump){({th,ph,rad,yaw,pitch}=to);draw();return}
+  const t0=performance.now(),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+  const step=now=>{const t=Math.min(1,(now-t0)/600),e=ease(t);th=from.th+(to.th-from.th)*e;ph=from.ph+(to.ph-from.ph)*e;rad=from.rad+(to.rad-from.rad)*e;yaw=from.yaw+(to.yaw-from.yaw)*e;pitch=from.pitch+(to.pitch-from.pitch)*e;draw();if(t<1)anim=requestAnimationFrame(step)};
+  anim=requestAnimationFrame(step)}
 let lastSize="";
 function draw(){const w=fig.clientWidth,h=fig.clientHeight;if(!w)return;
   if(lastSize!==w+"x"+h){R.setSize(w,h,false);composer?.setSize(w,h);lastSize=w+"x"+h}cam.aspect=w/h;
@@ -335,16 +352,20 @@ function draw(){const w=fig.clientWidth,h=fig.clientHeight;if(!w)return;
     const vis=eye||cam.position.clone().sub(c).dot(n)>0||ph<.15;
     // hidden walls still cast shadows, so daylight stays the same from every angle
     g.userData.mat.colorWrite=vis;g.userData.mat.depthWrite=vis;g.children.forEach(o=>{if(o.material!==g.userData.mat)o.visible=vis});
-    (winParts[k]||[]).forEach(o=>{o.children.forEach(ch=>{if(!ch.isLight)ch.visible=vis})})}
+    (winParts[k]||[]).forEach(o=>{o.children.forEach(ch=>{if(!ch.isLight)ch.visible=vis&&(!ch.userData.sky||eye||ph>.25)})})}
   if(walls.ceil){walls.ceil.visible=eye;walls.fix.visible=eye}
   if(composer)composer.render();else R.render(scene,cam)}
 const ro=new ResizeObserver(draw);ro.observe(fig);
 const ptrs=new Map();let pinch=0;
 fig.addEventListener("pointerdown",e=>{if(e.target.closest("button"))return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});fig.setPointerCapture(e.pointerId);fig.style.cursor="grabbing"});
-fig.addEventListener("pointermove",e=>{const p=ptrs.get(e.pointerId);if(!p)return;
+let vx=0,vy=0,lastMove=0;
+fig.addEventListener("pointermove",e=>{const p=ptrs.get(e.pointerId);if(!p)return;cancelAnimationFrame(anim);vx=e.clientX-p.x;vy=e.clientY-p.y;lastMove=performance.now();
   if(ptrs.size===2){const [a,b]=[...ptrs.values()];const d0=Math.hypot(a.x-b.x,a.y-b.y);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});const [c,d2]=[...ptrs.values()];const d1=Math.hypot(c.x-d2.x,c.y-d2.y);if(d0)rad=Math.max(8,Math.min(90,rad*d0/d1));draw();return}
   if(curView==="eye"){yaw-=(e.clientX-p.x)*.005;pitch=Math.max(-.7,Math.min(.5,pitch+(e.clientY-p.y)*.004))}else{th-=(e.clientX-p.x)*.008;ph=Math.max(.06,Math.min(1.45,ph-(e.clientY-p.y)*.006))}ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});draw()});
-const end=e=>{ptrs.delete(e.pointerId);if(!ptrs.size)fig.style.cursor="grab"};fig.addEventListener("pointerup",end);fig.addEventListener("pointercancel",end);
+// keep drifting a little after a flick, then settle
+const glide=()=>{if(Math.abs(vx)+Math.abs(vy)<.2)return;vx*=.9;vy*=.9;
+  if(curView==="eye"){yaw-=vx*.005;pitch=Math.max(-.7,Math.min(.5,pitch+vy*.004))}else{th-=vx*.008;ph=Math.max(.06,Math.min(1.45,ph-vy*.006))}draw();anim=requestAnimationFrame(glide)};
+const end=e=>{ptrs.delete(e.pointerId);if(!ptrs.size){fig.style.cursor="grab";if(performance.now()-lastMove<60&&!matchMedia("(prefers-reduced-motion: reduce)").matches)anim=requestAnimationFrame(glide);else{vx=vy=0}}};fig.addEventListener("pointerup",end);fig.addEventListener("pointercancel",end);
 fig.addEventListener("wheel",e=>{e.preventDefault();rad=Math.max(8,Math.min(90,rad*(1+e.deltaY*.001)));draw()},{passive:false});
 function highlight(key,on){const gs=groups[key]||groups[key.split("#")[0]]||[];
   gs.forEach(g=>g.traverse(o=>{if(!o.isMesh)return;if(on){if(!o.userData.m){o.userData.m=o.material;o.material=o.material.clone();o.material.emissive=lin("#d9b45a");o.material.emissiveIntensity=.6}}else if(o.userData.m){o.material=o.userData.m;o.userData.m=null}}));draw()}
