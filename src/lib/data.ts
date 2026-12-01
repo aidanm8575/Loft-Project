@@ -7,7 +7,7 @@ const FLOOR = { hardwood: "oak", tile: "tile", carpet: "carpet" };
 /** Per-hall finishes for the 3D view. */
 export const HP: Record<string, any> = Object.fromEntries(Object.values(registry.halls).map((h) => [h.id, {
   floor: FLOOR[h.style.floor], fc: h.style.floorColor, wall: h.style.wall, heat: h.style.heat === "radiator" ? "rad" : "base",
-  closet: h.style.closets === "wardrobe" ? "wardrobe" : "built", win: h.style.windows, wood: h.style.wood, trim: h.style.trim, confirmed: h.finishesConfirmed }]));
+  closet: h.style.closets === "wardrobe" ? "wardrobe" : "built", win: h.style.windows, block: h.style.wallFinish === "cinderblock", wood: h.style.wood, trim: h.style.trim, confirmed: h.finishesConfirmed }]));
 
 function expand(t) {
   const { w, d } = t.size, tpl = t.template ? TEMPLATES[t.template](w, d) : { geometry: {}, layouts: {} }, g = tpl.geometry;

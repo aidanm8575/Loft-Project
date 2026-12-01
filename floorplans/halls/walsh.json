@@ -10,7 +10,8 @@
     "closets": "wardrobe",
     "windows": "wide",
     "wood": "#b8946a",
-    "trim": "#f6f5f2"
+    "trim": "#f6f5f2",
+    "wallFinish": "cinderblock"
   },
   "finishesConfirmed": false
 }

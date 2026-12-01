@@ -10,7 +10,8 @@
     "closets": "wardrobe",
     "windows": "tall",
     "wood": "#8f6a48",
-    "trim": "#ffffff"
+    "trim": "#ffffff",
+    "wallFinish": "plaster"
   },
   "finishesConfirmed": true
 }

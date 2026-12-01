@@ -10,7 +10,8 @@
     "closets": "built-in",
     "windows": "wide",
     "wood": "#b08860",
-    "trim": "#f7f5f0"
+    "trim": "#f7f5f0",
+    "wallFinish": "plaster"
   },
   "finishesConfirmed": false
 }

@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { HALLS, HP, T, STYLES, C, CAT, RULE, RULES, SWAP, isBan } from "@/lib/data";
 import { design, lines, price, storeOf, link, money, ft, type PlanState, type Palette } from "@/lib/design";
-import { createScene, footprints, planSvg } from "@/lib/scene";
+import { createScene, footprints, planSvg, autoQuality, type Quality } from "@/lib/scene";
 import { usePlan } from "@/lib/usePlan";
 import { supabase, sharingEnabled } from "@/lib/supabase";
 
@@ -21,10 +21,20 @@ export default function Planner({ planId }: { planId: string }) {
   const cv = useRef<HTMLCanvasElement>(null), fig = useRef<HTMLDivElement>(null), scene = useRef<any>(null);
   useEffect(() => {
     if (!cv.current || !fig.current) return;
-    scene.current = createScene(cv.current, fig.current);
+    try { scene.current = createScene(cv.current, fig.current, { quality: autoQuality() }); setQ(scene.current.quality()); }
+    catch { setGl("none"); }
     return () => { scene.current?.dispose(); scene.current = null; };
   }, []);
-  useEffect(() => { scene.current?.build({ ...d, fps }, S.hall); }, [d, fps, S.hall]);
+  const [gl, setGl] = useState<"loading" | "ready" | "none">("loading");
+  const [q, setQ] = useState<Quality>("medium"), [view, setView] = useState("eye");
+  useEffect(() => {
+    if (!scene.current) return;
+    let live = true; setGl("loading");
+    scene.current.build({ ...d, fps }, S.hall).then(() => live && setGl("ready")).catch(() => live && setGl("none"));
+    return () => { live = false; };
+  }, [d, fps, S.hall]);
+  const pickView = (v: string) => { setView(v); scene.current?.setView(v); };
+  const pickQ = (v: Quality) => { setQ(v); scene.current?.setQuality(v); };
 
   const H = HALLS[S.hall];
   const set = (p: Partial<PlanState>) => update(p);
@@ -113,9 +123,12 @@ export default function Planner({ planId }: { planId: string }) {
           <canvas ref={cv} aria-label="3D model of the furnished dorm room" />
           <div className="hud">
             <span className="tag">{d.name}</span>
-            <div className="views">{(["corner", "top", "window"] as const).map((v) => <button key={v} onClick={() => scene.current?.setView(v)}>{{ corner: "Corner", top: "Top", window: "From door" }[v]}</button>)}</div>
+            <div className="views">{(["eye", "corner", "top"] as const).map((v) => <button key={v} aria-pressed={view === v} onClick={() => pickView(v)}>{{ eye: "Walk in", corner: "Corner", top: "Top" }[v]}</button>)}</div>
           </div>
-          <span className="hint">Drag to turn · scroll or pinch to zoom · hover a list item to find it</span>
+          <span className="hint">{view === "eye" ? "Drag to look around" : "Drag to turn · scroll or pinch to zoom"}</span>
+          <label className="qual">Quality<select value={q} onChange={(e) => pickQ(e.target.value as Quality)}><option value="high">High</option><option value="medium">Balanced</option><option value="low">Battery saver</option></select></label>
+          {gl === "loading" && <div className="loading" role="status"><span className="spinner" aria-hidden="true" />Building your room…</div>}
+          {gl === "none" && <div className="loading fallback" role="status"><div dangerouslySetInnerHTML={{ __html: planSvg({ ...d, fps }) }} /><p>3D isn&apos;t available on this device, so here&apos;s the floor plan. Everything else still works.</p></div>}
         </div>
         <div className="stats">
           {[[ft(d.rt.w) + " × " + ft(d.rt.d), `${d.rt.label}, ${d.rt.n} resident${d.rt.n > 1 ? "s" : ""}`], [money(tot.reduce((a, b) => a + b, 0) / d.n), `per person (budget ${money(S.budget)})`], [Math.round(area - used) + " sq ft", `open floor of ${Math.round(area)}`], [String(d.ids.length), "pieces in this draft"]]

@@ -22,6 +22,7 @@ export const Hall = z.object({
   style: z.object({
     floor: z.enum(["hardwood", "tile", "carpet"]), floorColor: z.string(), wall: z.string(),
     heat: z.enum(["radiator", "baseboard"]), closets: z.enum(["built-in", "wardrobe"]), windows: z.enum(["wide", "tall"]), wood: z.string(), trim: z.string(),
+    wallFinish: z.enum(["plaster", "cinderblock"]).default("plaster"),
   }),
   finishesConfirmed: z.boolean().default(false),
 });

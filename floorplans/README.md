@@ -4,7 +4,7 @@ Every room in the app comes from the JSON files in this folder. To add a room ty
 
 ```
 floorplans/
-  halls/<hall>.json             finishes for the 3D view (floor, walls, heat, closets, windows)
+  halls/<hall>.json             finishes for the 3D view (floor, wall finish, heat, closets, windows)
   rooms/<hall>/<type>.json      one room type and every room number that has it
 ```
 
@@ -19,6 +19,10 @@ All measurements are in **feet**, measured on the inside of the walls. Picture t
 - Wall codes: `C` corridor/door wall, `W` window wall, `L` left wall, `R` right wall. For an inside wall, use a plane: `X11.5+` is the +x face of a wall at x = 11.5, and `Z10.8-` is the −z face of a wall at z = 10.8.
 
 BC's IR&P plans are drawn at 1/16″ = 1′-0″, so 1 ft = 4.5 pt on the PDF page. Measure from wall centre lines, then subtract about 4″.
+
+## Hall file
+
+`style` sets what the 3D view draws: `floor` (hardwood, tile or carpet) and `floorColor`, `wall` colour and `wallFinish` (plaster or cinderblock), `heat` (radiator or baseboard), `closets` (built-in or wardrobe), `windows` (wide or tall), and the `wood` and `trim` colours. Set `finishesConfirmed` to true once someone has checked them against the real hall.
 
 ## Room type file
 
